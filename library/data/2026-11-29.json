@@ -1,6 +1,6 @@
 {
  "date": "2026-11-29",
- "fetched_at": "2026-11-29T21:30:04+08:00",
+ "fetched_at": "2026-11-29T22:00:04+08:00",
  "areas": [
   {
    "date": "2026-11-29",
@@ -4329,7 +4329,7 @@
      "end": "24:00",
      "type": "U",
      "status": "booked",
-     "entry_id": 2298793
+     "entry_id": 2299064
     },
     {
      "date": "2026-11-29",
@@ -4498,6 +4498,18 @@
      "type": "U",
      "status": "booked",
      "entry_id": 2299048
+    },
+    {
+     "date": "2026-11-29",
+     "area": 8,
+     "area_name": "LC Study Rooms",
+     "room_id": 67,
+     "room": "LC-11",
+     "start": "23:30",
+     "end": "24:00",
+     "type": "U",
+     "status": "booked",
+     "entry_id": 2299051
     }
    ]
   },
