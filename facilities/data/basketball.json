@@ -3,7 +3,7 @@
  "id": "2",
  "name": "篮球",
  "en": "Basketball",
- "fetched_at": "2026-11-30T07:18:12+08:00",
+ "fetched_at": "2026-11-30T09:15:03+08:00",
  "days": [
   {
    "date": "2026-11-30",
@@ -36,30 +36,13 @@
      "id": 41,
      "name": "Basketball Court (Outdoor)",
      "location": "SPORTS - Seafront",
-     "available": false,
-     "indoor": false,
-     "slots": null
-    },
-    {
-     "id": 102,
-     "name": "Basketball Court A (half court)",
-     "location": "SPORTS - Seafront",
-     "available": false,
-     "indoor": true,
-     "slots": null
-    }
-   ]
-  },
-  {
-   "date": "2026-12-01",
-   "courts": [
-    {
-     "id": 6,
-     "name": "Basketball Court A (half court)",
-     "location": "SPORTS - LG1",
      "available": true,
-     "indoor": true,
+     "indoor": false,
      "slots": [
+      {
+       "start": "07:00",
+       "available": false
+      },
       {
        "start": "08:00",
        "available": false
@@ -70,11 +53,11 @@
       },
       {
        "start": "10:00",
-       "available": false
+       "available": true
       },
       {
        "start": "11:00",
-       "available": false
+       "available": true
       },
       {
        "start": "12:00",
@@ -82,11 +65,11 @@
       },
       {
        "start": "13:00",
-       "available": false
+       "available": true
       },
       {
        "start": "14:00",
-       "available": false
+       "available": true
       },
       {
        "start": "15:00",
@@ -117,6 +100,27 @@
        "available": false
       }
      ]
+    },
+    {
+     "id": 102,
+     "name": "Basketball Court A (half court)",
+     "location": "SPORTS - Seafront",
+     "available": false,
+     "indoor": true,
+     "slots": null
+    }
+   ]
+  },
+  {
+   "date": "2026-12-01",
+   "courts": [
+    {
+     "id": 6,
+     "name": "Basketball Court A (half court)",
+     "location": "SPORTS - LG1",
+     "available": false,
+     "indoor": true,
+     "slots": null
     },
     {
      "id": 7,
