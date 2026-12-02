@@ -1,6 +1,6 @@
 {
  "date": "2026-12-02",
- "fetched_at": "2026-12-02T18:00:05+08:00",
+ "fetched_at": "2026-12-02T18:30:03+08:00",
  "areas": [
   {
    "date": "2026-12-02",
@@ -2037,18 +2037,6 @@
      "date": "2026-12-02",
      "area": 3,
      "area_name": "Group Study Rooms",
-     "room_id": 12,
-     "room": "LG1-363",
-     "start": "18:30",
-     "end": "20:30",
-     "type": "U",
-     "status": "booked",
-     "entry_id": 2300374
-    },
-    {
-     "date": "2026-12-02",
-     "area": 3,
-     "area_name": "Group Study Rooms",
      "room_id": 13,
      "room": "LG3-15",
      "start": "18:30",
@@ -2332,6 +2320,18 @@
      "type": "U",
      "status": "booked",
      "entry_id": 2307829
+    },
+    {
+     "date": "2026-12-02",
+     "area": 3,
+     "area_name": "Group Study Rooms",
+     "room_id": 94,
+     "room": "LG3-08",
+     "start": "20:00",
+     "end": "22:00",
+     "type": "U",
+     "status": "booked",
+     "entry_id": 2307866
     },
     {
      "date": "2026-12-02",
@@ -4251,6 +4251,18 @@
      "date": "2026-12-02",
      "area": 8,
      "area_name": "LC Study Rooms",
+     "room_id": 68,
+     "room": "LC-12",
+     "start": "21:00",
+     "end": "22:00",
+     "type": "U",
+     "status": "booked",
+     "entry_id": 2307868
+    },
+    {
+     "date": "2026-12-02",
+     "area": 8,
+     "area_name": "LC Study Rooms",
      "room_id": 69,
      "room": "LC-13",
      "start": "21:00",
@@ -4426,6 +4438,18 @@
      "type": "U",
      "status": "booked",
      "entry_id": 2300743
+    },
+    {
+     "date": "2026-12-02",
+     "area": 8,
+     "area_name": "LC Study Rooms",
+     "room_id": 58,
+     "room": "LC-02",
+     "start": "23:00",
+     "end": "24:00",
+     "type": "U",
+     "status": "booked",
+     "entry_id": 2307885
     },
     {
      "date": "2026-12-02",
@@ -4903,6 +4927,18 @@
      "type": "U",
      "status": "booked",
      "entry_id": 2300780
+    },
+    {
+     "date": "2026-12-02",
+     "area": 20,
+     "area_name": "Study Pods",
+     "room_id": 118,
+     "room": "POD-07",
+     "start": "18:30",
+     "end": "19:30",
+     "type": "U",
+     "status": "booked",
+     "entry_id": 2307883
     },
     {
      "date": "2026-12-02",
