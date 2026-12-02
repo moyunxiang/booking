@@ -238,3 +238,20 @@ a.book{color:var(--ink-2);border-bottom:1px solid var(--rule)}
 .pnow b{color:var(--green)}
 .tr.zh .shut{position:absolute;left:10px;top:4px;font-size:12px;color:var(--muted)}
 .rules{font-size:13px;margin:12px 0 0;line-height:1.6}
+
+/* 网页直接预约（facilities，只有存了密钥的浏览器才出现） */
+.bk-b,.bk-x{display:block;margin:6px 0 0 auto;font:inherit;font-size:13px;font-weight:700;padding:5px 14px;border-radius:999px;cursor:pointer}
+.bk-b{background:var(--ink);color:var(--paper);border:1px solid var(--ink)}
+.bk-x{background:transparent;color:var(--red);border:1px solid var(--red);font-weight:600}
+.fr i.can-book{cursor:pointer}
+@media (hover:hover){.fr i.can-book:hover{outline:2px solid var(--ink);outline-offset:-1px}}
+.bk-sheet{position:fixed;left:50%;bottom:max(16px,env(safe-area-inset-bottom));transform:translateX(-50%);width:min(520px,calc(100% - 24px));
+  background:var(--card);border:1.5px solid var(--ink);border-radius:var(--radius);padding:14px 16px;box-shadow:0 10px 30px rgba(0,0,0,.18);z-index:50}
+.bk-sheet[hidden]{display:none}
+.bk-msg{font-size:15px;line-height:1.5}
+.bk-msg small{color:var(--ink-2)}
+.bk-btns{display:flex;gap:10px;margin-top:12px}
+.bk-btns:empty{display:none}
+.bk-btns button{flex:1;font:inherit;font-weight:700;padding:11px 12px;border-radius:10px;border:1px solid var(--rule);background:var(--paper);color:var(--ink);cursor:pointer}
+.bk-btns .go{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.bk-btns .danger{background:var(--red);color:#fff;border-color:var(--red)}
