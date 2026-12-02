@@ -1,6 +1,6 @@
 {
  "date": "2026-12-03",
- "fetched_at": "2026-12-02T13:30:05+08:00",
+ "fetched_at": "2026-12-02T14:00:05+08:00",
  "areas": [
   {
    "date": "2026-12-03",
@@ -2227,6 +2227,18 @@
      "type": "T",
      "status": "booked",
      "entry_id": 2300660
+    },
+    {
+     "date": "2026-12-03",
+     "area": 20,
+     "area_name": "Study Pods",
+     "room_id": 117,
+     "room": "POD-06",
+     "start": "13:30",
+     "end": "14:30",
+     "type": "T",
+     "status": "booked",
+     "entry_id": 2300790
     },
     {
      "date": "2026-12-03",
