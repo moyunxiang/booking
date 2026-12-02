@@ -1,6 +1,6 @@
 {
  "date": "2026-12-02",
- "fetched_at": "2026-12-02T16:30:05+08:00",
+ "fetched_at": "2026-12-02T17:00:05+08:00",
  "areas": [
   {
    "date": "2026-12-02",
@@ -1681,9 +1681,9 @@
      "room": "1-350",
      "start": "17:00",
      "end": "19:00",
-     "type": "U",
+     "type": "R",
      "status": "booked",
-     "entry_id": 2300740
+     "entry_id": 2306959
     },
     {
      "date": "2026-12-02",
@@ -1720,6 +1720,18 @@
      "type": "U",
      "status": "booked",
      "entry_id": 2301653
+    },
+    {
+     "date": "2026-12-02",
+     "area": 3,
+     "area_name": "Group Study Rooms",
+     "room_id": 169,
+     "room": "LG1-330",
+     "start": "17:00",
+     "end": "18:00",
+     "type": "U",
+     "status": "booked",
+     "entry_id": 2307824
     },
     {
      "date": "2026-12-02",
@@ -1780,18 +1792,6 @@
      "type": "U",
      "status": "booked",
      "entry_id": 2298651
-    },
-    {
-     "date": "2026-12-02",
-     "area": 3,
-     "area_name": "Group Study Rooms",
-     "room_id": 169,
-     "room": "LG1-330",
-     "start": "17:30",
-     "end": "19:30",
-     "type": "U",
-     "status": "booked",
-     "entry_id": 2300295
     },
     {
      "date": "2026-12-02",
@@ -1941,6 +1941,18 @@
      "date": "2026-12-02",
      "area": 3,
      "area_name": "Group Study Rooms",
+     "room_id": 14,
+     "room": "LG3-16",
+     "start": "18:00",
+     "end": "20:00",
+     "type": "T",
+     "status": "booked",
+     "entry_id": 2307825
+    },
+    {
+     "date": "2026-12-02",
+     "area": 3,
+     "area_name": "Group Study Rooms",
      "room_id": 15,
      "room": "LG3-17",
      "start": "18:00",
@@ -2080,6 +2092,18 @@
      "type": "U",
      "status": "booked",
      "entry_id": 2301606
+    },
+    {
+     "date": "2026-12-02",
+     "area": 3,
+     "area_name": "Group Study Rooms",
+     "room_id": 40,
+     "room": "LG4-05",
+     "start": "19:00",
+     "end": "20:00",
+     "type": "U",
+     "status": "booked",
+     "entry_id": 2307822
     },
     {
      "date": "2026-12-02",
