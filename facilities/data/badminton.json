@@ -3,7 +3,7 @@
  "id": "3",
  "name": "羽毛球",
  "en": "Badminton",
- "fetched_at": "2026-12-03T10:15:05+08:00",
+ "fetched_at": "2026-12-03T11:15:05+08:00",
  "days": [
   {
    "date": "2026-12-03",
@@ -19,30 +19,6 @@
     {
      "id": 3,
      "name": "Badminton Court 2",
-     "location": "SPORTS - LG1",
-     "available": false,
-     "indoor": true,
-     "slots": null
-    },
-    {
-     "id": 4,
-     "name": "Badminton Court 3",
-     "location": "SPORTS - LG1",
-     "available": false,
-     "indoor": true,
-     "slots": null
-    },
-    {
-     "id": 5,
-     "name": "Badminton Court 4",
-     "location": "SPORTS - LG1",
-     "available": false,
-     "indoor": true,
-     "slots": null
-    },
-    {
-     "id": 79,
-     "name": "Badminton Court 5 (singles only)",
      "location": "SPORTS - LG1",
      "available": true,
      "indoor": true,
@@ -77,7 +53,7 @@
       },
       {
        "start": "15:00",
-       "available": true
+       "available": false
       },
       {
        "start": "16:00",
@@ -101,9 +77,33 @@
       },
       {
        "start": "21:00",
-       "available": false
+       "available": true
       }
      ]
+    },
+    {
+     "id": 4,
+     "name": "Badminton Court 3",
+     "location": "SPORTS - LG1",
+     "available": false,
+     "indoor": true,
+     "slots": null
+    },
+    {
+     "id": 5,
+     "name": "Badminton Court 4",
+     "location": "SPORTS - LG1",
+     "available": false,
+     "indoor": true,
+     "slots": null
+    },
+    {
+     "id": 79,
+     "name": "Badminton Court 5 (singles only)",
+     "location": "SPORTS - LG1",
+     "available": false,
+     "indoor": true,
+     "slots": null
     },
     {
      "id": 80,
