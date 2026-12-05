@@ -1,6 +1,6 @@
 {
  "date": "2026-12-06",
- "fetched_at": "2026-12-05T13:00:05+08:00",
+ "fetched_at": "2026-12-05T13:30:05+08:00",
  "areas": [
   {
    "date": "2026-12-06",
@@ -578,6 +578,18 @@
      "date": "2026-12-06",
      "area": 3,
      "area_name": "Group Study Rooms",
+     "room_id": 131,
+     "room": "LG3-07",
+     "start": "12:00",
+     "end": "14:00",
+     "type": "U",
+     "status": "booked",
+     "entry_id": 2309190
+    },
+    {
+     "date": "2026-12-06",
+     "area": 3,
+     "area_name": "Group Study Rooms",
      "room_id": 168,
      "room": "LG1- Media and Discussion",
      "start": "13:00",
@@ -645,6 +657,18 @@
      "type": "U",
      "status": "booked",
      "entry_id": 2309141
+    },
+    {
+     "date": "2026-12-06",
+     "area": 3,
+     "area_name": "Group Study Rooms",
+     "room_id": 131,
+     "room": "LG3-07",
+     "start": "14:00",
+     "end": "16:00",
+     "type": "U",
+     "status": "booked",
+     "entry_id": 2309193
     },
     {
      "date": "2026-12-06",
