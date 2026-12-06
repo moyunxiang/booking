@@ -1,6 +1,6 @@
 {
  "date": "2026-12-07",
- "fetched_at": "2026-12-06T21:00:05+08:00",
+ "fetched_at": "2026-12-06T21:30:05+08:00",
  "areas": [
   {
    "date": "2026-12-07",
@@ -1868,6 +1868,18 @@
      "date": "2026-12-07",
      "area": 8,
      "area_name": "LC Study Rooms",
+     "room_id": 58,
+     "room": "LC-02",
+     "start": "00:00",
+     "end": "02:00",
+     "type": "U",
+     "status": "booked",
+     "entry_id": 2310118
+    },
+    {
+     "date": "2026-12-07",
+     "area": 8,
+     "area_name": "LC Study Rooms",
      "room_id": 59,
      "room": "LC-03",
      "start": "00:00",
@@ -1952,13 +1964,13 @@
      "date": "2026-12-07",
      "area": 8,
      "area_name": "LC Study Rooms",
-     "room_id": 73,
-     "room": "LC-17",
+     "room_id": 72,
+     "room": "LC-16",
      "start": "00:00",
-     "end": "01:00",
+     "end": "01:30",
      "type": "U",
      "status": "booked",
-     "entry_id": 2310092
+     "entry_id": 2310117
     },
     {
      "date": "2026-12-07",
@@ -2007,6 +2019,18 @@
      "type": "U",
      "status": "booked",
      "entry_id": 2310087
+    },
+    {
+     "date": "2026-12-07",
+     "area": 8,
+     "area_name": "LC Study Rooms",
+     "room_id": 58,
+     "room": "LC-02",
+     "start": "02:00",
+     "end": "04:00",
+     "type": "U",
+     "status": "booked",
+     "entry_id": 2310119
     },
     {
      "date": "2026-12-07",
@@ -2619,6 +2643,18 @@
      "type": "U",
      "status": "booked",
      "entry_id": 2295965
+    },
+    {
+     "date": "2026-12-07",
+     "area": 8,
+     "area_name": "LC Study Rooms",
+     "room_id": 57,
+     "room": "LC-01",
+     "start": "17:00",
+     "end": "19:00",
+     "type": "U",
+     "status": "booked",
+     "entry_id": 2310122
     },
     {
      "date": "2026-12-07",
