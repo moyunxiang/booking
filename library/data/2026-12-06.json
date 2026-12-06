@@ -1,6 +1,6 @@
 {
  "date": "2026-12-06",
- "fetched_at": "2026-12-06T18:30:05+08:00",
+ "fetched_at": "2026-12-06T19:00:05+08:00",
  "areas": [
   {
    "date": "2026-12-06",
@@ -2726,6 +2726,18 @@
      "date": "2026-12-06",
      "area": 3,
      "area_name": "Group Study Rooms",
+     "room_id": 131,
+     "room": "LG3-07",
+     "start": "20:30",
+     "end": "22:30",
+     "type": "U",
+     "status": "booked",
+     "entry_id": 2310045
+    },
+    {
+     "date": "2026-12-06",
+     "area": 3,
+     "area_name": "Group Study Rooms",
      "room_id": 32,
      "room": "LG4-09",
      "start": "20:30",
@@ -4136,6 +4148,30 @@
      "date": "2026-12-06",
      "area": 8,
      "area_name": "LC Study Rooms",
+     "room_id": 62,
+     "room": "LC-06",
+     "start": "19:00",
+     "end": "20:00",
+     "type": "U",
+     "status": "booked",
+     "entry_id": 2310053
+    },
+    {
+     "date": "2026-12-06",
+     "area": 8,
+     "area_name": "LC Study Rooms",
+     "room_id": 66,
+     "room": "LC-10",
+     "start": "19:00",
+     "end": "19:30",
+     "type": "U",
+     "status": "booked",
+     "entry_id": 2310043
+    },
+    {
+     "date": "2026-12-06",
+     "area": 8,
+     "area_name": "LC Study Rooms",
      "room_id": 67,
      "room": "LC-11",
      "start": "19:00",
@@ -4268,6 +4304,18 @@
      "date": "2026-12-06",
      "area": 8,
      "area_name": "LC Study Rooms",
+     "room_id": 66,
+     "room": "LC-10",
+     "start": "20:00",
+     "end": "21:00",
+     "type": "U",
+     "status": "booked",
+     "entry_id": 2310037
+    },
+    {
+     "date": "2026-12-06",
+     "area": 8,
+     "area_name": "LC Study Rooms",
      "room_id": 67,
      "room": "LC-11",
      "start": "20:00",
@@ -4347,6 +4395,18 @@
      "type": "U",
      "status": "booked",
      "entry_id": 2308920
+    },
+    {
+     "date": "2026-12-06",
+     "area": 8,
+     "area_name": "LC Study Rooms",
+     "room_id": 60,
+     "room": "LC-04",
+     "start": "21:00",
+     "end": "22:00",
+     "type": "T",
+     "status": "booked",
+     "entry_id": 2310032
     },
     {
      "date": "2026-12-06",
