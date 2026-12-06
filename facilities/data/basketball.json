@@ -3,7 +3,7 @@
  "id": "2",
  "name": "篮球",
  "en": "Basketball",
- "fetched_at": "2026-12-06T15:15:05+08:00",
+ "fetched_at": "2026-12-06T16:15:05+08:00",
  "days": [
   {
    "date": "2026-12-06",
@@ -652,11 +652,11 @@
       },
       {
        "start": "16:00",
-       "available": false
+       "available": true
       },
       {
        "start": "17:00",
-       "available": true
+       "available": false
       },
       {
        "start": "18:00",
