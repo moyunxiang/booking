@@ -1,6 +1,6 @@
 {
  "date": "2026-12-07",
- "fetched_at": "2026-12-07T18:00:03+08:00",
+ "fetched_at": "2026-12-07T18:30:04+08:00",
  "areas": [
   {
    "date": "2026-12-07",
@@ -2414,18 +2414,6 @@
      "date": "2026-12-07",
      "area": 3,
      "area_name": "Group Study Rooms",
-     "room_id": 128,
-     "room": "LG5-02",
-     "start": "18:30",
-     "end": "20:30",
-     "type": "T",
-     "status": "booked",
-     "entry_id": 2310629
-    },
-    {
-     "date": "2026-12-07",
-     "area": 3,
-     "area_name": "Group Study Rooms",
      "room_id": 126,
      "room": "1-350",
      "start": "19:00",
@@ -2601,6 +2589,30 @@
      "type": "U",
      "status": "booked",
      "entry_id": 2310143
+    },
+    {
+     "date": "2026-12-07",
+     "area": 3,
+     "area_name": "Group Study Rooms",
+     "room_id": 16,
+     "room": "LG4-14",
+     "start": "19:30",
+     "end": "20:30",
+     "type": "U",
+     "status": "booked",
+     "entry_id": 2310668
+    },
+    {
+     "date": "2026-12-07",
+     "area": 3,
+     "area_name": "Group Study Rooms",
+     "room_id": 17,
+     "room": "LG4-15",
+     "start": "19:30",
+     "end": "20:00",
+     "type": "U",
+     "status": "booked",
+     "entry_id": 2310678
     },
     {
      "date": "2026-12-07",
@@ -2949,6 +2961,18 @@
      "type": "U",
      "status": "booked",
      "entry_id": 2310188
+    },
+    {
+     "date": "2026-12-07",
+     "area": 3,
+     "area_name": "Group Study Rooms",
+     "room_id": 25,
+     "room": "LG3 Seminar",
+     "start": "21:00",
+     "end": "22:30",
+     "type": "T",
+     "status": "booked",
+     "entry_id": 2310684
     },
     {
      "date": "2026-12-07",
@@ -4719,6 +4743,18 @@
      "type": "U",
      "status": "booked",
      "entry_id": 2310648
+    },
+    {
+     "date": "2026-12-07",
+     "area": 8,
+     "area_name": "LC Study Rooms",
+     "room_id": 61,
+     "room": "LC-05",
+     "start": "18:30",
+     "end": "20:00",
+     "type": "U",
+     "status": "booked",
+     "entry_id": 2310676
     },
     {
      "date": "2026-12-07",
