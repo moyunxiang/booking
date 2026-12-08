@@ -1,6 +1,6 @@
 {
  "date": "2026-12-08",
- "fetched_at": "2026-12-08T19:30:04+08:00",
+ "fetched_at": "2026-12-08T20:00:05+08:00",
  "areas": [
   {
    "date": "2026-12-08",
@@ -2813,10 +2813,10 @@
      "room_id": 32,
      "room": "LG4-09",
      "start": "20:30",
-     "end": "22:30",
-     "type": "U",
+     "end": "21:30",
+     "type": "R",
      "status": "booked",
-     "entry_id": 2311161
+     "entry_id": 2313055
     },
     {
      "date": "2026-12-08",
@@ -2877,6 +2877,18 @@
      "type": "U",
      "status": "booked",
      "entry_id": 2310839
+    },
+    {
+     "date": "2026-12-08",
+     "area": 3,
+     "area_name": "Group Study Rooms",
+     "room_id": 131,
+     "room": "LG3-07",
+     "start": "21:00",
+     "end": "22:00",
+     "type": "U",
+     "status": "booked",
+     "entry_id": 2313060
     },
     {
      "date": "2026-12-08",
@@ -2966,13 +2978,13 @@
      "date": "2026-12-08",
      "area": 3,
      "area_name": "Group Study Rooms",
-     "room_id": 37,
-     "room": "LG1-355",
-     "start": "22:00",
+     "room_id": 32,
+     "room": "LG4-09",
+     "start": "21:30",
      "end": "22:30",
      "type": "U",
      "status": "booked",
-     "entry_id": 2313002
+     "entry_id": 2313056
     },
     {
      "date": "2026-12-08",
