@@ -1,6 +1,6 @@
 {
  "date": "2026-12-10",
- "fetched_at": "2026-12-10T16:30:05+08:00",
+ "fetched_at": "2026-12-10T17:00:05+08:00",
  "areas": [
   {
    "date": "2026-12-10",
@@ -2054,6 +2054,18 @@
      "date": "2026-12-10",
      "area": 3,
      "area_name": "Group Study Rooms",
+     "room_id": 92,
+     "room": "LG4-02",
+     "start": "17:30",
+     "end": "18:00",
+     "type": "T",
+     "status": "booked",
+     "entry_id": 2314207
+    },
+    {
+     "date": "2026-12-10",
+     "area": 3,
+     "area_name": "Group Study Rooms",
      "room_id": 30,
      "room": "LG4-07",
      "start": "17:30",
@@ -2181,6 +2193,18 @@
      "type": "U",
      "status": "booked",
      "entry_id": 2313940
+    },
+    {
+     "date": "2026-12-10",
+     "area": 3,
+     "area_name": "Group Study Rooms",
+     "room_id": 39,
+     "room": "LG4-04",
+     "start": "18:00",
+     "end": "19:00",
+     "type": "U",
+     "status": "booked",
+     "entry_id": 2314206
     },
     {
      "date": "2026-12-10",
@@ -2325,18 +2349,6 @@
      "type": "T",
      "status": "booked",
      "entry_id": 2313954
-    },
-    {
-     "date": "2026-12-10",
-     "area": 3,
-     "area_name": "Group Study Rooms",
-     "room_id": 89,
-     "room": "LG1-361",
-     "start": "19:00",
-     "end": "21:00",
-     "type": "T",
-     "status": "booked",
-     "entry_id": 2312900
     },
     {
      "date": "2026-12-10",
@@ -2709,6 +2721,18 @@
      "type": "T",
      "status": "booked",
      "entry_id": 2314028
+    },
+    {
+     "date": "2026-12-10",
+     "area": 3,
+     "area_name": "Group Study Rooms",
+     "room_id": 31,
+     "room": "LG4-08",
+     "start": "21:00",
+     "end": "22:00",
+     "type": "U",
+     "status": "booked",
+     "entry_id": 2314216
     }
    ]
   },
@@ -4223,10 +4247,10 @@
      "room_id": 57,
      "room": "LC-01",
      "start": "17:30",
-     "end": "18:30",
+     "end": "19:00",
      "type": "U",
      "status": "booked",
-     "entry_id": 2301667
+     "entry_id": 2314210
     },
     {
      "date": "2026-12-10",
