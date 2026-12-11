@@ -1,6 +1,6 @@
 {
  "date": "2026-12-12",
- "fetched_at": "2026-12-11T12:30:05+08:00",
+ "fetched_at": "2026-12-11T13:00:05+08:00",
  "areas": [
   {
    "date": "2026-12-12",
@@ -1407,6 +1407,18 @@
      "type": "T",
      "status": "booked",
      "entry_id": 2313070
+    },
+    {
+     "date": "2026-12-12",
+     "area": 8,
+     "area_name": "LC Study Rooms",
+     "room_id": 65,
+     "room": "LC-09",
+     "start": "18:30",
+     "end": "20:30",
+     "type": "T",
+     "status": "booked",
+     "entry_id": 2314569
     },
     {
      "date": "2026-12-12",
