@@ -1,6 +1,6 @@
 {
  "date": "2026-12-14",
- "fetched_at": "2026-12-14T18:00:05+08:00",
+ "fetched_at": "2026-12-14T18:30:01+08:00",
  "areas": [
   {
    "date": "2026-12-14",
@@ -2510,6 +2510,18 @@
      "date": "2026-12-14",
      "area": 3,
      "area_name": "Group Study Rooms",
+     "room_id": 169,
+     "room": "LG1-330",
+     "start": "19:00",
+     "end": "20:30",
+     "type": "U",
+     "status": "booked",
+     "entry_id": 2316334
+    },
+    {
+     "date": "2026-12-14",
+     "area": 3,
+     "area_name": "Group Study Rooms",
      "room_id": 170,
      "room": "LG1-356",
      "start": "19:00",
@@ -2577,6 +2589,18 @@
      "type": "U",
      "status": "booked",
      "entry_id": 2316122
+    },
+    {
+     "date": "2026-12-14",
+     "area": 3,
+     "area_name": "Group Study Rooms",
+     "room_id": 126,
+     "room": "1-350",
+     "start": "19:30",
+     "end": "20:30",
+     "type": "U",
+     "status": "booked",
+     "entry_id": 2316323
     },
     {
      "date": "2026-12-14",
@@ -3009,6 +3033,18 @@
      "type": "U",
      "status": "booked",
      "entry_id": 2316043
+    },
+    {
+     "date": "2026-12-14",
+     "area": 3,
+     "area_name": "Group Study Rooms",
+     "room_id": 129,
+     "room": "LG5-03",
+     "start": "21:00",
+     "end": "22:30",
+     "type": "U",
+     "status": "booked",
+     "entry_id": 2316333
     },
     {
      "date": "2026-12-14",
@@ -5369,6 +5405,18 @@
      "date": "2026-12-14",
      "area": 20,
      "area_name": "Study Pods",
+     "room_id": 114,
+     "room": "POD-03",
+     "start": "18:30",
+     "end": "20:30",
+     "type": "U",
+     "status": "booked",
+     "entry_id": 2316326
+    },
+    {
+     "date": "2026-12-14",
+     "area": 20,
+     "area_name": "Study Pods",
      "room_id": 115,
      "room": "POD-04",
      "start": "18:30",
@@ -5424,6 +5472,18 @@
      "type": "U",
      "status": "booked",
      "entry_id": 2316288
+    },
+    {
+     "date": "2026-12-14",
+     "area": 20,
+     "area_name": "Study Pods",
+     "room_id": 114,
+     "room": "POD-03",
+     "start": "20:30",
+     "end": "22:30",
+     "type": "U",
+     "status": "booked",
+     "entry_id": 2316327
     }
    ]
   }
