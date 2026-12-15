@@ -1,6 +1,6 @@
 {
  "date": "2026-12-15",
- "fetched_at": "2026-12-15T16:00:04+08:00",
+ "fetched_at": "2026-12-15T16:30:03+08:00",
  "areas": [
   {
    "date": "2026-12-15",
@@ -2306,18 +2306,6 @@
      "date": "2026-12-15",
      "area": 3,
      "area_name": "Group Study Rooms",
-     "room_id": 14,
-     "room": "LG3-16",
-     "start": "18:30",
-     "end": "20:30",
-     "type": "U",
-     "status": "booked",
-     "entry_id": 2316310
-    },
-    {
-     "date": "2026-12-15",
-     "area": 3,
-     "area_name": "Group Study Rooms",
      "room_id": 92,
      "room": "LG4-02",
      "start": "18:30",
@@ -2426,6 +2414,18 @@
      "date": "2026-12-15",
      "area": 3,
      "area_name": "Group Study Rooms",
+     "room_id": 126,
+     "room": "1-350",
+     "start": "20:00",
+     "end": "22:00",
+     "type": "U",
+     "status": "booked",
+     "entry_id": 2316792
+    },
+    {
+     "date": "2026-12-15",
+     "area": 3,
+     "area_name": "Group Study Rooms",
      "room_id": 29,
      "room": "LG1-362",
      "start": "20:00",
@@ -2529,18 +2529,6 @@
      "type": "U",
      "status": "booked",
      "entry_id": 2315708
-    },
-    {
-     "date": "2026-12-15",
-     "area": 3,
-     "area_name": "Group Study Rooms",
-     "room_id": 12,
-     "room": "LG1-363",
-     "start": "20:30",
-     "end": "22:30",
-     "type": "U",
-     "status": "booked",
-     "entry_id": 2316585
     },
     {
      "date": "2026-12-15",
@@ -4836,6 +4824,30 @@
      "type": "U",
      "status": "booked",
      "entry_id": 2316427
+    },
+    {
+     "date": "2026-12-15",
+     "area": 20,
+     "area_name": "Study Pods",
+     "room_id": 117,
+     "room": "POD-06",
+     "start": "17:00",
+     "end": "19:00",
+     "type": "U",
+     "status": "booked",
+     "entry_id": 2316787
+    },
+    {
+     "date": "2026-12-15",
+     "area": 20,
+     "area_name": "Study Pods",
+     "room_id": 114,
+     "room": "POD-03",
+     "start": "18:00",
+     "end": "19:30",
+     "type": "U",
+     "status": "booked",
+     "entry_id": 2316789
     },
     {
      "date": "2026-12-15",
