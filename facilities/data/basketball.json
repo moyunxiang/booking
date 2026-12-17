@@ -3,7 +3,7 @@
  "id": "2",
  "name": "篮球",
  "en": "Basketball",
- "fetched_at": "2026-12-17T10:24:20+08:00",
+ "fetched_at": "2026-12-17T12:15:05+08:00",
  "days": [
   {
    "date": "2026-12-17",
@@ -61,7 +61,7 @@
       },
       {
        "start": "12:00",
-       "available": true
+       "available": false
       },
       {
        "start": "13:00",
@@ -81,7 +81,7 @@
       },
       {
        "start": "17:00",
-       "available": false
+       "available": true
       },
       {
        "start": "18:00",
@@ -807,11 +807,11 @@
       },
       {
        "start": "20:00",
-       "available": false
+       "available": true
       },
       {
        "start": "21:00",
-       "available": false
+       "available": true
       }
      ]
     },
@@ -872,11 +872,11 @@
       },
       {
        "start": "20:00",
-       "available": false
+       "available": true
       },
       {
        "start": "21:00",
-       "available": false
+       "available": true
       }
      ]
     },
