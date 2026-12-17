@@ -1,6 +1,6 @@
 {
  "date": "2026-12-17",
- "fetched_at": "2026-12-17T09:05:24+08:00",
+ "fetched_at": "2026-12-17T10:06:46+08:00",
  "areas": [
   {
    "date": "2026-12-17",
@@ -45,6 +45,18 @@
      "type": "H",
      "status": "unbookable",
      "entry_id": 2317269
+    },
+    {
+     "date": "2026-12-17",
+     "area": 14,
+     "area_name": "3D Printers",
+     "room_id": 101,
+     "room": "Printer 1 (Mono-colour)",
+     "start": "13:30",
+     "end": "14:30",
+     "type": "R",
+     "status": "booked",
+     "entry_id": 2317505
     },
     {
      "date": "2026-12-17",
