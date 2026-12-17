@@ -1,0 +1,1867 @@
+{
+ "date": "2026-12-23",
+ "fetched_at": "2026-12-17T08:30:01+08:00",
+ "areas": [
+  {
+   "date": "2026-12-23",
+   "area": 3,
+   "area_name": "Group Study Rooms",
+   "resolution": 1800,
+   "open": "08:00",
+   "close": "22:30",
+   "rooms": [
+    {
+     "id": 126,
+     "name": "1-350",
+     "capacity": 8
+    },
+    {
+     "id": 28,
+     "name": "1-351",
+     "capacity": 5
+    },
+    {
+     "id": 11,
+     "name": "1-352",
+     "capacity": 8
+    },
+    {
+     "id": 90,
+     "name": "LG1-327",
+     "capacity": 5
+    },
+    {
+     "id": 167,
+     "name": "LG1-328",
+     "capacity": 8
+    },
+    {
+     "id": 168,
+     "name": "LG1- Media and Discussion",
+     "capacity": 10
+    },
+    {
+     "id": 169,
+     "name": "LG1-330",
+     "capacity": 8
+    },
+    {
+     "id": 91,
+     "name": "LG1-353",
+     "capacity": 4
+    },
+    {
+     "id": 43,
+     "name": "LG1-354",
+     "capacity": 5
+    },
+    {
+     "id": 37,
+     "name": "LG1-355",
+     "capacity": 5
+    },
+    {
+     "id": 170,
+     "name": "LG1-356",
+     "capacity": 3
+    },
+    {
+     "id": 89,
+     "name": "LG1-361",
+     "capacity": 8
+    },
+    {
+     "id": 29,
+     "name": "LG1-362",
+     "capacity": 6
+    },
+    {
+     "id": 12,
+     "name": "LG1-363",
+     "capacity": 6
+    },
+    {
+     "id": 25,
+     "name": "LG3 Seminar",
+     "capacity": 16
+    },
+    {
+     "id": 93,
+     "name": "LG3-04",
+     "capacity": 5
+    },
+    {
+     "id": 95,
+     "name": "LG3-05",
+     "capacity": 4
+    },
+    {
+     "id": 131,
+     "name": "LG3-07",
+     "capacity": 8
+    },
+    {
+     "id": 94,
+     "name": "LG3-08",
+     "capacity": 6
+    },
+    {
+     "id": 132,
+     "name": "LG3-09",
+     "capacity": 8
+    },
+    {
+     "id": 13,
+     "name": "LG3-15",
+     "capacity": 5
+    },
+    {
+     "id": 14,
+     "name": "LG3-16",
+     "capacity": 5
+    },
+    {
+     "id": 15,
+     "name": "LG3-17",
+     "capacity": 10
+    },
+    {
+     "id": 44,
+     "name": "LG3-27",
+     "capacity": 5
+    },
+    {
+     "id": 92,
+     "name": "LG4-02",
+     "capacity": 4
+    },
+    {
+     "id": 39,
+     "name": "LG4-04",
+     "capacity": 5
+    },
+    {
+     "id": 40,
+     "name": "LG4-05",
+     "capacity": 5
+    },
+    {
+     "id": 30,
+     "name": "LG4-07",
+     "capacity": 8
+    },
+    {
+     "id": 31,
+     "name": "LG4-08",
+     "capacity": 5
+    },
+    {
+     "id": 32,
+     "name": "LG4-09",
+     "capacity": 6
+    },
+    {
+     "id": 16,
+     "name": "LG4-14",
+     "capacity": 4
+    },
+    {
+     "id": 17,
+     "name": "LG4-15",
+     "capacity": 5
+    },
+    {
+     "id": 18,
+     "name": "LG4-16",
+     "capacity": 5
+    },
+    {
+     "id": 76,
+     "name": "LG4-17",
+     "capacity": 5
+    },
+    {
+     "id": 45,
+     "name": "LG4-27",
+     "capacity": 5
+    },
+    {
+     "id": 127,
+     "name": "LG5-01",
+     "capacity": 4
+    },
+    {
+     "id": 128,
+     "name": "LG5-02",
+     "capacity": 4
+    },
+    {
+     "id": 129,
+     "name": "LG5-03",
+     "capacity": 4
+    }
+   ],
+   "bookings": [
+    {
+     "date": "2026-12-23",
+     "area": 3,
+     "area_name": "Group Study Rooms",
+     "room_id": 126,
+     "room": "1-350",
+     "start": "08:00",
+     "end": "22:30",
+     "type": "D",
+     "status": "booked",
+     "entry_id": 2295076
+    },
+    {
+     "date": "2026-12-23",
+     "area": 3,
+     "area_name": "Group Study Rooms",
+     "room_id": 28,
+     "room": "1-351",
+     "start": "08:00",
+     "end": "22:30",
+     "type": "D",
+     "status": "booked",
+     "entry_id": 2300676
+    },
+    {
+     "date": "2026-12-23",
+     "area": 3,
+     "area_name": "Group Study Rooms",
+     "room_id": 11,
+     "room": "1-352",
+     "start": "08:00",
+     "end": "22:30",
+     "type": "D",
+     "status": "booked",
+     "entry_id": 2300677
+    },
+    {
+     "date": "2026-12-23",
+     "area": 3,
+     "area_name": "Group Study Rooms",
+     "room_id": 90,
+     "room": "LG1-327",
+     "start": "08:00",
+     "end": "09:00",
+     "type": "H",
+     "status": "unbookable",
+     "entry_id": 2304313
+    },
+    {
+     "date": "2026-12-23",
+     "area": 3,
+     "area_name": "Group Study Rooms",
+     "room_id": 167,
+     "room": "LG1-328",
+     "start": "08:00",
+     "end": "09:00",
+     "type": "H",
+     "status": "unbookable",
+     "entry_id": 2304338
+    },
+    {
+     "date": "2026-12-23",
+     "area": 3,
+     "area_name": "Group Study Rooms",
+     "room_id": 168,
+     "room": "LG1- Media and Discussion",
+     "start": "08:00",
+     "end": "09:00",
+     "type": "H",
+     "status": "unbookable",
+     "entry_id": 2304363
+    },
+    {
+     "date": "2026-12-23",
+     "area": 3,
+     "area_name": "Group Study Rooms",
+     "room_id": 169,
+     "room": "LG1-330",
+     "start": "08:00",
+     "end": "09:00",
+     "type": "H",
+     "status": "unbookable",
+     "entry_id": 2304388
+    },
+    {
+     "date": "2026-12-23",
+     "area": 3,
+     "area_name": "Group Study Rooms",
+     "room_id": 91,
+     "room": "LG1-353",
+     "start": "08:00",
+     "end": "09:00",
+     "type": "H",
+     "status": "unbookable",
+     "entry_id": 2304413
+    },
+    {
+     "date": "2026-12-23",
+     "area": 3,
+     "area_name": "Group Study Rooms",
+     "room_id": 43,
+     "room": "LG1-354",
+     "start": "08:00",
+     "end": "09:00",
+     "type": "H",
+     "status": "unbookable",
+     "entry_id": 2304438
+    },
+    {
+     "date": "2026-12-23",
+     "area": 3,
+     "area_name": "Group Study Rooms",
+     "room_id": 37,
+     "room": "LG1-355",
+     "start": "08:00",
+     "end": "09:00",
+     "type": "H",
+     "status": "unbookable",
+     "entry_id": 2304463
+    },
+    {
+     "date": "2026-12-23",
+     "area": 3,
+     "area_name": "Group Study Rooms",
+     "room_id": 170,
+     "room": "LG1-356",
+     "start": "08:00",
+     "end": "09:00",
+     "type": "H",
+     "status": "unbookable",
+     "entry_id": 2309896
+    },
+    {
+     "date": "2026-12-23",
+     "area": 3,
+     "area_name": "Group Study Rooms",
+     "room_id": 89,
+     "room": "LG1-361",
+     "start": "08:00",
+     "end": "09:00",
+     "type": "H",
+     "status": "unbookable",
+     "entry_id": 2304488
+    },
+    {
+     "date": "2026-12-23",
+     "area": 3,
+     "area_name": "Group Study Rooms",
+     "room_id": 29,
+     "room": "LG1-362",
+     "start": "08:00",
+     "end": "09:00",
+     "type": "H",
+     "status": "unbookable",
+     "entry_id": 2304513
+    },
+    {
+     "date": "2026-12-23",
+     "area": 3,
+     "area_name": "Group Study Rooms",
+     "room_id": 12,
+     "room": "LG1-363",
+     "start": "08:00",
+     "end": "09:00",
+     "type": "H",
+     "status": "unbookable",
+     "entry_id": 2304538
+    },
+    {
+     "date": "2026-12-23",
+     "area": 3,
+     "area_name": "Group Study Rooms",
+     "room_id": 25,
+     "room": "LG3 Seminar",
+     "start": "08:00",
+     "end": "09:00",
+     "type": "H",
+     "status": "unbookable",
+     "entry_id": 2304563
+    },
+    {
+     "date": "2026-12-23",
+     "area": 3,
+     "area_name": "Group Study Rooms",
+     "room_id": 93,
+     "room": "LG3-04",
+     "start": "08:00",
+     "end": "09:00",
+     "type": "H",
+     "status": "unbookable",
+     "entry_id": 2304588
+    },
+    {
+     "date": "2026-12-23",
+     "area": 3,
+     "area_name": "Group Study Rooms",
+     "room_id": 95,
+     "room": "LG3-05",
+     "start": "08:00",
+     "end": "09:00",
+     "type": "H",
+     "status": "unbookable",
+     "entry_id": 2304613
+    },
+    {
+     "date": "2026-12-23",
+     "area": 3,
+     "area_name": "Group Study Rooms",
+     "room_id": 131,
+     "room": "LG3-07",
+     "start": "08:00",
+     "end": "09:00",
+     "type": "H",
+     "status": "unbookable",
+     "entry_id": 2304638
+    },
+    {
+     "date": "2026-12-23",
+     "area": 3,
+     "area_name": "Group Study Rooms",
+     "room_id": 94,
+     "room": "LG3-08",
+     "start": "08:00",
+     "end": "09:00",
+     "type": "H",
+     "status": "unbookable",
+     "entry_id": 2304663
+    },
+    {
+     "date": "2026-12-23",
+     "area": 3,
+     "area_name": "Group Study Rooms",
+     "room_id": 132,
+     "room": "LG3-09",
+     "start": "08:00",
+     "end": "09:00",
+     "type": "H",
+     "status": "unbookable",
+     "entry_id": 2304688
+    },
+    {
+     "date": "2026-12-23",
+     "area": 3,
+     "area_name": "Group Study Rooms",
+     "room_id": 13,
+     "room": "LG3-15",
+     "start": "08:00",
+     "end": "09:00",
+     "type": "H",
+     "status": "unbookable",
+     "entry_id": 2304713
+    },
+    {
+     "date": "2026-12-23",
+     "area": 3,
+     "area_name": "Group Study Rooms",
+     "room_id": 14,
+     "room": "LG3-16",
+     "start": "08:00",
+     "end": "09:00",
+     "type": "H",
+     "status": "unbookable",
+     "entry_id": 2304738
+    },
+    {
+     "date": "2026-12-23",
+     "area": 3,
+     "area_name": "Group Study Rooms",
+     "room_id": 15,
+     "room": "LG3-17",
+     "start": "08:00",
+     "end": "09:00",
+     "type": "H",
+     "status": "unbookable",
+     "entry_id": 2304763
+    },
+    {
+     "date": "2026-12-23",
+     "area": 3,
+     "area_name": "Group Study Rooms",
+     "room_id": 44,
+     "room": "LG3-27",
+     "start": "08:00",
+     "end": "09:00",
+     "type": "H",
+     "status": "unbookable",
+     "entry_id": 2304788
+    },
+    {
+     "date": "2026-12-23",
+     "area": 3,
+     "area_name": "Group Study Rooms",
+     "room_id": 92,
+     "room": "LG4-02",
+     "start": "08:00",
+     "end": "09:00",
+     "type": "H",
+     "status": "unbookable",
+     "entry_id": 2304813
+    },
+    {
+     "date": "2026-12-23",
+     "area": 3,
+     "area_name": "Group Study Rooms",
+     "room_id": 39,
+     "room": "LG4-04",
+     "start": "08:00",
+     "end": "09:00",
+     "type": "H",
+     "status": "unbookable",
+     "entry_id": 2304838
+    },
+    {
+     "date": "2026-12-23",
+     "area": 3,
+     "area_name": "Group Study Rooms",
+     "room_id": 40,
+     "room": "LG4-05",
+     "start": "08:00",
+     "end": "09:00",
+     "type": "H",
+     "status": "unbookable",
+     "entry_id": 2304863
+    },
+    {
+     "date": "2026-12-23",
+     "area": 3,
+     "area_name": "Group Study Rooms",
+     "room_id": 30,
+     "room": "LG4-07",
+     "start": "08:00",
+     "end": "09:00",
+     "type": "H",
+     "status": "unbookable",
+     "entry_id": 2304888
+    },
+    {
+     "date": "2026-12-23",
+     "area": 3,
+     "area_name": "Group Study Rooms",
+     "room_id": 31,
+     "room": "LG4-08",
+     "start": "08:00",
+     "end": "09:00",
+     "type": "H",
+     "status": "unbookable",
+     "entry_id": 2304913
+    },
+    {
+     "date": "2026-12-23",
+     "area": 3,
+     "area_name": "Group Study Rooms",
+     "room_id": 32,
+     "room": "LG4-09",
+     "start": "08:00",
+     "end": "09:00",
+     "type": "H",
+     "status": "unbookable",
+     "entry_id": 2304938
+    },
+    {
+     "date": "2026-12-23",
+     "area": 3,
+     "area_name": "Group Study Rooms",
+     "room_id": 16,
+     "room": "LG4-14",
+     "start": "08:00",
+     "end": "09:00",
+     "type": "H",
+     "status": "unbookable",
+     "entry_id": 2304963
+    },
+    {
+     "date": "2026-12-23",
+     "area": 3,
+     "area_name": "Group Study Rooms",
+     "room_id": 17,
+     "room": "LG4-15",
+     "start": "08:00",
+     "end": "09:00",
+     "type": "H",
+     "status": "unbookable",
+     "entry_id": 2304988
+    },
+    {
+     "date": "2026-12-23",
+     "area": 3,
+     "area_name": "Group Study Rooms",
+     "room_id": 18,
+     "room": "LG4-16",
+     "start": "08:00",
+     "end": "09:00",
+     "type": "H",
+     "status": "unbookable",
+     "entry_id": 2305013
+    },
+    {
+     "date": "2026-12-23",
+     "area": 3,
+     "area_name": "Group Study Rooms",
+     "room_id": 76,
+     "room": "LG4-17",
+     "start": "08:00",
+     "end": "09:00",
+     "type": "H",
+     "status": "unbookable",
+     "entry_id": 2305038
+    },
+    {
+     "date": "2026-12-23",
+     "area": 3,
+     "area_name": "Group Study Rooms",
+     "room_id": 45,
+     "room": "LG4-27",
+     "start": "08:00",
+     "end": "09:00",
+     "type": "H",
+     "status": "unbookable",
+     "entry_id": 2305063
+    },
+    {
+     "date": "2026-12-23",
+     "area": 3,
+     "area_name": "Group Study Rooms",
+     "room_id": 127,
+     "room": "LG5-01",
+     "start": "08:00",
+     "end": "22:30",
+     "type": "H",
+     "status": "unbookable",
+     "entry_id": 2307006
+    },
+    {
+     "date": "2026-12-23",
+     "area": 3,
+     "area_name": "Group Study Rooms",
+     "room_id": 128,
+     "room": "LG5-02",
+     "start": "08:00",
+     "end": "22:30",
+     "type": "H",
+     "status": "unbookable",
+     "entry_id": 2307049
+    },
+    {
+     "date": "2026-12-23",
+     "area": 3,
+     "area_name": "Group Study Rooms",
+     "room_id": 129,
+     "room": "LG5-03",
+     "start": "08:00",
+     "end": "22:30",
+     "type": "H",
+     "status": "unbookable",
+     "entry_id": 2307092
+    },
+    {
+     "date": "2026-12-23",
+     "area": 3,
+     "area_name": "Group Study Rooms",
+     "room_id": 90,
+     "room": "LG1-327",
+     "start": "18:30",
+     "end": "22:30",
+     "type": "H",
+     "status": "unbookable",
+     "entry_id": 2305088
+    },
+    {
+     "date": "2026-12-23",
+     "area": 3,
+     "area_name": "Group Study Rooms",
+     "room_id": 167,
+     "room": "LG1-328",
+     "start": "18:30",
+     "end": "22:30",
+     "type": "H",
+     "status": "unbookable",
+     "entry_id": 2305113
+    },
+    {
+     "date": "2026-12-23",
+     "area": 3,
+     "area_name": "Group Study Rooms",
+     "room_id": 168,
+     "room": "LG1- Media and Discussion",
+     "start": "18:30",
+     "end": "22:30",
+     "type": "H",
+     "status": "unbookable",
+     "entry_id": 2305138
+    },
+    {
+     "date": "2026-12-23",
+     "area": 3,
+     "area_name": "Group Study Rooms",
+     "room_id": 169,
+     "room": "LG1-330",
+     "start": "18:30",
+     "end": "22:30",
+     "type": "H",
+     "status": "unbookable",
+     "entry_id": 2305163
+    },
+    {
+     "date": "2026-12-23",
+     "area": 3,
+     "area_name": "Group Study Rooms",
+     "room_id": 91,
+     "room": "LG1-353",
+     "start": "18:30",
+     "end": "22:30",
+     "type": "H",
+     "status": "unbookable",
+     "entry_id": 2305188
+    },
+    {
+     "date": "2026-12-23",
+     "area": 3,
+     "area_name": "Group Study Rooms",
+     "room_id": 43,
+     "room": "LG1-354",
+     "start": "18:30",
+     "end": "22:30",
+     "type": "H",
+     "status": "unbookable",
+     "entry_id": 2305213
+    },
+    {
+     "date": "2026-12-23",
+     "area": 3,
+     "area_name": "Group Study Rooms",
+     "room_id": 37,
+     "room": "LG1-355",
+     "start": "18:30",
+     "end": "22:30",
+     "type": "H",
+     "status": "unbookable",
+     "entry_id": 2305238
+    },
+    {
+     "date": "2026-12-23",
+     "area": 3,
+     "area_name": "Group Study Rooms",
+     "room_id": 170,
+     "room": "LG1-356",
+     "start": "18:30",
+     "end": "22:30",
+     "type": "H",
+     "status": "unbookable",
+     "entry_id": 2316645
+    },
+    {
+     "date": "2026-12-23",
+     "area": 3,
+     "area_name": "Group Study Rooms",
+     "room_id": 89,
+     "room": "LG1-361",
+     "start": "18:30",
+     "end": "22:30",
+     "type": "H",
+     "status": "unbookable",
+     "entry_id": 2305263
+    },
+    {
+     "date": "2026-12-23",
+     "area": 3,
+     "area_name": "Group Study Rooms",
+     "room_id": 29,
+     "room": "LG1-362",
+     "start": "18:30",
+     "end": "22:30",
+     "type": "H",
+     "status": "unbookable",
+     "entry_id": 2305288
+    },
+    {
+     "date": "2026-12-23",
+     "area": 3,
+     "area_name": "Group Study Rooms",
+     "room_id": 12,
+     "room": "LG1-363",
+     "start": "18:30",
+     "end": "22:30",
+     "type": "H",
+     "status": "unbookable",
+     "entry_id": 2305313
+    },
+    {
+     "date": "2026-12-23",
+     "area": 3,
+     "area_name": "Group Study Rooms",
+     "room_id": 25,
+     "room": "LG3 Seminar",
+     "start": "18:30",
+     "end": "22:30",
+     "type": "H",
+     "status": "unbookable",
+     "entry_id": 2305338
+    },
+    {
+     "date": "2026-12-23",
+     "area": 3,
+     "area_name": "Group Study Rooms",
+     "room_id": 93,
+     "room": "LG3-04",
+     "start": "18:30",
+     "end": "22:30",
+     "type": "H",
+     "status": "unbookable",
+     "entry_id": 2305363
+    },
+    {
+     "date": "2026-12-23",
+     "area": 3,
+     "area_name": "Group Study Rooms",
+     "room_id": 95,
+     "room": "LG3-05",
+     "start": "18:30",
+     "end": "22:30",
+     "type": "H",
+     "status": "unbookable",
+     "entry_id": 2305388
+    },
+    {
+     "date": "2026-12-23",
+     "area": 3,
+     "area_name": "Group Study Rooms",
+     "room_id": 131,
+     "room": "LG3-07",
+     "start": "18:30",
+     "end": "22:30",
+     "type": "H",
+     "status": "unbookable",
+     "entry_id": 2305413
+    },
+    {
+     "date": "2026-12-23",
+     "area": 3,
+     "area_name": "Group Study Rooms",
+     "room_id": 94,
+     "room": "LG3-08",
+     "start": "18:30",
+     "end": "22:30",
+     "type": "H",
+     "status": "unbookable",
+     "entry_id": 2305438
+    },
+    {
+     "date": "2026-12-23",
+     "area": 3,
+     "area_name": "Group Study Rooms",
+     "room_id": 132,
+     "room": "LG3-09",
+     "start": "18:30",
+     "end": "22:30",
+     "type": "H",
+     "status": "unbookable",
+     "entry_id": 2305463
+    },
+    {
+     "date": "2026-12-23",
+     "area": 3,
+     "area_name": "Group Study Rooms",
+     "room_id": 13,
+     "room": "LG3-15",
+     "start": "18:30",
+     "end": "22:30",
+     "type": "H",
+     "status": "unbookable",
+     "entry_id": 2305488
+    },
+    {
+     "date": "2026-12-23",
+     "area": 3,
+     "area_name": "Group Study Rooms",
+     "room_id": 14,
+     "room": "LG3-16",
+     "start": "18:30",
+     "end": "22:30",
+     "type": "H",
+     "status": "unbookable",
+     "entry_id": 2305513
+    },
+    {
+     "date": "2026-12-23",
+     "area": 3,
+     "area_name": "Group Study Rooms",
+     "room_id": 15,
+     "room": "LG3-17",
+     "start": "18:30",
+     "end": "22:30",
+     "type": "H",
+     "status": "unbookable",
+     "entry_id": 2305538
+    },
+    {
+     "date": "2026-12-23",
+     "area": 3,
+     "area_name": "Group Study Rooms",
+     "room_id": 44,
+     "room": "LG3-27",
+     "start": "18:30",
+     "end": "22:30",
+     "type": "H",
+     "status": "unbookable",
+     "entry_id": 2305563
+    },
+    {
+     "date": "2026-12-23",
+     "area": 3,
+     "area_name": "Group Study Rooms",
+     "room_id": 92,
+     "room": "LG4-02",
+     "start": "18:30",
+     "end": "22:30",
+     "type": "H",
+     "status": "unbookable",
+     "entry_id": 2305588
+    },
+    {
+     "date": "2026-12-23",
+     "area": 3,
+     "area_name": "Group Study Rooms",
+     "room_id": 39,
+     "room": "LG4-04",
+     "start": "18:30",
+     "end": "22:30",
+     "type": "H",
+     "status": "unbookable",
+     "entry_id": 2305613
+    },
+    {
+     "date": "2026-12-23",
+     "area": 3,
+     "area_name": "Group Study Rooms",
+     "room_id": 40,
+     "room": "LG4-05",
+     "start": "18:30",
+     "end": "22:30",
+     "type": "H",
+     "status": "unbookable",
+     "entry_id": 2305638
+    },
+    {
+     "date": "2026-12-23",
+     "area": 3,
+     "area_name": "Group Study Rooms",
+     "room_id": 30,
+     "room": "LG4-07",
+     "start": "18:30",
+     "end": "22:30",
+     "type": "H",
+     "status": "unbookable",
+     "entry_id": 2305663
+    },
+    {
+     "date": "2026-12-23",
+     "area": 3,
+     "area_name": "Group Study Rooms",
+     "room_id": 31,
+     "room": "LG4-08",
+     "start": "18:30",
+     "end": "22:30",
+     "type": "H",
+     "status": "unbookable",
+     "entry_id": 2305688
+    },
+    {
+     "date": "2026-12-23",
+     "area": 3,
+     "area_name": "Group Study Rooms",
+     "room_id": 32,
+     "room": "LG4-09",
+     "start": "18:30",
+     "end": "22:30",
+     "type": "H",
+     "status": "unbookable",
+     "entry_id": 2305713
+    },
+    {
+     "date": "2026-12-23",
+     "area": 3,
+     "area_name": "Group Study Rooms",
+     "room_id": 16,
+     "room": "LG4-14",
+     "start": "18:30",
+     "end": "22:30",
+     "type": "H",
+     "status": "unbookable",
+     "entry_id": 2305738
+    },
+    {
+     "date": "2026-12-23",
+     "area": 3,
+     "area_name": "Group Study Rooms",
+     "room_id": 17,
+     "room": "LG4-15",
+     "start": "18:30",
+     "end": "22:30",
+     "type": "H",
+     "status": "unbookable",
+     "entry_id": 2305763
+    },
+    {
+     "date": "2026-12-23",
+     "area": 3,
+     "area_name": "Group Study Rooms",
+     "room_id": 18,
+     "room": "LG4-16",
+     "start": "18:30",
+     "end": "22:30",
+     "type": "H",
+     "status": "unbookable",
+     "entry_id": 2305788
+    },
+    {
+     "date": "2026-12-23",
+     "area": 3,
+     "area_name": "Group Study Rooms",
+     "room_id": 76,
+     "room": "LG4-17",
+     "start": "18:30",
+     "end": "22:30",
+     "type": "H",
+     "status": "unbookable",
+     "entry_id": 2305813
+    },
+    {
+     "date": "2026-12-23",
+     "area": 3,
+     "area_name": "Group Study Rooms",
+     "room_id": 45,
+     "room": "LG4-27",
+     "start": "18:30",
+     "end": "22:30",
+     "type": "H",
+     "status": "unbookable",
+     "entry_id": 2305838
+    }
+   ]
+  },
+  {
+   "date": "2026-12-23",
+   "area": 8,
+   "area_name": "LC Study Rooms",
+   "resolution": 1800,
+   "open": "00:00",
+   "close": "24:00",
+   "rooms": [
+    {
+     "id": 57,
+     "name": "LC-01",
+     "capacity": 7
+    },
+    {
+     "id": 58,
+     "name": "LC-02",
+     "capacity": 7
+    },
+    {
+     "id": 59,
+     "name": "LC-03",
+     "capacity": 7
+    },
+    {
+     "id": 60,
+     "name": "LC-04",
+     "capacity": 7
+    },
+    {
+     "id": 61,
+     "name": "LC-05",
+     "capacity": 7
+    },
+    {
+     "id": 62,
+     "name": "LC-06",
+     "capacity": 7
+    },
+    {
+     "id": 63,
+     "name": "LC-07",
+     "capacity": 7
+    },
+    {
+     "id": 64,
+     "name": "LC-08",
+     "capacity": 7
+    },
+    {
+     "id": 65,
+     "name": "LC-09",
+     "capacity": 7
+    },
+    {
+     "id": 66,
+     "name": "LC-10",
+     "capacity": 7
+    },
+    {
+     "id": 67,
+     "name": "LC-11",
+     "capacity": 7
+    },
+    {
+     "id": 68,
+     "name": "LC-12",
+     "capacity": 7
+    },
+    {
+     "id": 69,
+     "name": "LC-13",
+     "capacity": 7
+    },
+    {
+     "id": 70,
+     "name": "LC-14",
+     "capacity": 10
+    },
+    {
+     "id": 71,
+     "name": "LC-15",
+     "capacity": 10
+    },
+    {
+     "id": 72,
+     "name": "LC-16",
+     "capacity": 10
+    },
+    {
+     "id": 73,
+     "name": "LC-17",
+     "capacity": 10
+    },
+    {
+     "id": 108,
+     "name": "LC-18",
+     "capacity": 6
+    }
+   ],
+   "bookings": [
+    {
+     "date": "2026-12-23",
+     "area": 8,
+     "area_name": "LC Study Rooms",
+     "room_id": 57,
+     "room": "LC-01",
+     "start": "00:00",
+     "end": "09:00",
+     "type": "H",
+     "status": "unbookable",
+     "entry_id": 2303412
+    },
+    {
+     "date": "2026-12-23",
+     "area": 8,
+     "area_name": "LC Study Rooms",
+     "room_id": 58,
+     "room": "LC-02",
+     "start": "00:00",
+     "end": "09:00",
+     "type": "H",
+     "status": "unbookable",
+     "entry_id": 2303437
+    },
+    {
+     "date": "2026-12-23",
+     "area": 8,
+     "area_name": "LC Study Rooms",
+     "room_id": 59,
+     "room": "LC-03",
+     "start": "00:00",
+     "end": "09:00",
+     "type": "H",
+     "status": "unbookable",
+     "entry_id": 2303462
+    },
+    {
+     "date": "2026-12-23",
+     "area": 8,
+     "area_name": "LC Study Rooms",
+     "room_id": 60,
+     "room": "LC-04",
+     "start": "00:00",
+     "end": "09:00",
+     "type": "H",
+     "status": "unbookable",
+     "entry_id": 2303487
+    },
+    {
+     "date": "2026-12-23",
+     "area": 8,
+     "area_name": "LC Study Rooms",
+     "room_id": 61,
+     "room": "LC-05",
+     "start": "00:00",
+     "end": "09:00",
+     "type": "H",
+     "status": "unbookable",
+     "entry_id": 2303512
+    },
+    {
+     "date": "2026-12-23",
+     "area": 8,
+     "area_name": "LC Study Rooms",
+     "room_id": 62,
+     "room": "LC-06",
+     "start": "00:00",
+     "end": "09:00",
+     "type": "H",
+     "status": "unbookable",
+     "entry_id": 2303537
+    },
+    {
+     "date": "2026-12-23",
+     "area": 8,
+     "area_name": "LC Study Rooms",
+     "room_id": 63,
+     "room": "LC-07",
+     "start": "00:00",
+     "end": "09:00",
+     "type": "H",
+     "status": "unbookable",
+     "entry_id": 2303562
+    },
+    {
+     "date": "2026-12-23",
+     "area": 8,
+     "area_name": "LC Study Rooms",
+     "room_id": 64,
+     "room": "LC-08",
+     "start": "00:00",
+     "end": "09:00",
+     "type": "H",
+     "status": "unbookable",
+     "entry_id": 2303587
+    },
+    {
+     "date": "2026-12-23",
+     "area": 8,
+     "area_name": "LC Study Rooms",
+     "room_id": 65,
+     "room": "LC-09",
+     "start": "00:00",
+     "end": "09:00",
+     "type": "H",
+     "status": "unbookable",
+     "entry_id": 2303612
+    },
+    {
+     "date": "2026-12-23",
+     "area": 8,
+     "area_name": "LC Study Rooms",
+     "room_id": 66,
+     "room": "LC-10",
+     "start": "00:00",
+     "end": "09:00",
+     "type": "H",
+     "status": "unbookable",
+     "entry_id": 2303637
+    },
+    {
+     "date": "2026-12-23",
+     "area": 8,
+     "area_name": "LC Study Rooms",
+     "room_id": 67,
+     "room": "LC-11",
+     "start": "00:00",
+     "end": "09:00",
+     "type": "H",
+     "status": "unbookable",
+     "entry_id": 2303662
+    },
+    {
+     "date": "2026-12-23",
+     "area": 8,
+     "area_name": "LC Study Rooms",
+     "room_id": 68,
+     "room": "LC-12",
+     "start": "00:00",
+     "end": "09:00",
+     "type": "H",
+     "status": "unbookable",
+     "entry_id": 2303687
+    },
+    {
+     "date": "2026-12-23",
+     "area": 8,
+     "area_name": "LC Study Rooms",
+     "room_id": 69,
+     "room": "LC-13",
+     "start": "00:00",
+     "end": "09:00",
+     "type": "H",
+     "status": "unbookable",
+     "entry_id": 2303712
+    },
+    {
+     "date": "2026-12-23",
+     "area": 8,
+     "area_name": "LC Study Rooms",
+     "room_id": 70,
+     "room": "LC-14",
+     "start": "00:00",
+     "end": "09:00",
+     "type": "H",
+     "status": "unbookable",
+     "entry_id": 2303737
+    },
+    {
+     "date": "2026-12-23",
+     "area": 8,
+     "area_name": "LC Study Rooms",
+     "room_id": 71,
+     "room": "LC-15",
+     "start": "00:00",
+     "end": "09:00",
+     "type": "H",
+     "status": "unbookable",
+     "entry_id": 2303762
+    },
+    {
+     "date": "2026-12-23",
+     "area": 8,
+     "area_name": "LC Study Rooms",
+     "room_id": 72,
+     "room": "LC-16",
+     "start": "00:00",
+     "end": "09:00",
+     "type": "H",
+     "status": "unbookable",
+     "entry_id": 2303787
+    },
+    {
+     "date": "2026-12-23",
+     "area": 8,
+     "area_name": "LC Study Rooms",
+     "room_id": 73,
+     "room": "LC-17",
+     "start": "00:00",
+     "end": "09:00",
+     "type": "H",
+     "status": "unbookable",
+     "entry_id": 2303812
+    },
+    {
+     "date": "2026-12-23",
+     "area": 8,
+     "area_name": "LC Study Rooms",
+     "room_id": 108,
+     "room": "LC-18",
+     "start": "00:00",
+     "end": "09:00",
+     "type": "H",
+     "status": "unbookable",
+     "entry_id": 2303837
+    },
+    {
+     "date": "2026-12-23",
+     "area": 8,
+     "area_name": "LC Study Rooms",
+     "room_id": 65,
+     "room": "LC-09",
+     "start": "12:30",
+     "end": "14:30",
+     "type": "U",
+     "status": "booked",
+     "entry_id": 2315417
+    },
+    {
+     "date": "2026-12-23",
+     "area": 8,
+     "area_name": "LC Study Rooms",
+     "room_id": 57,
+     "room": "LC-01",
+     "start": "18:30",
+     "end": "24:00",
+     "type": "H",
+     "status": "unbookable",
+     "entry_id": 2303862
+    },
+    {
+     "date": "2026-12-23",
+     "area": 8,
+     "area_name": "LC Study Rooms",
+     "room_id": 58,
+     "room": "LC-02",
+     "start": "18:30",
+     "end": "24:00",
+     "type": "H",
+     "status": "unbookable",
+     "entry_id": 2303887
+    },
+    {
+     "date": "2026-12-23",
+     "area": 8,
+     "area_name": "LC Study Rooms",
+     "room_id": 59,
+     "room": "LC-03",
+     "start": "18:30",
+     "end": "24:00",
+     "type": "H",
+     "status": "unbookable",
+     "entry_id": 2303912
+    },
+    {
+     "date": "2026-12-23",
+     "area": 8,
+     "area_name": "LC Study Rooms",
+     "room_id": 60,
+     "room": "LC-04",
+     "start": "18:30",
+     "end": "24:00",
+     "type": "H",
+     "status": "unbookable",
+     "entry_id": 2303937
+    },
+    {
+     "date": "2026-12-23",
+     "area": 8,
+     "area_name": "LC Study Rooms",
+     "room_id": 61,
+     "room": "LC-05",
+     "start": "18:30",
+     "end": "24:00",
+     "type": "H",
+     "status": "unbookable",
+     "entry_id": 2303962
+    },
+    {
+     "date": "2026-12-23",
+     "area": 8,
+     "area_name": "LC Study Rooms",
+     "room_id": 62,
+     "room": "LC-06",
+     "start": "18:30",
+     "end": "24:00",
+     "type": "H",
+     "status": "unbookable",
+     "entry_id": 2303987
+    },
+    {
+     "date": "2026-12-23",
+     "area": 8,
+     "area_name": "LC Study Rooms",
+     "room_id": 63,
+     "room": "LC-07",
+     "start": "18:30",
+     "end": "24:00",
+     "type": "H",
+     "status": "unbookable",
+     "entry_id": 2304012
+    },
+    {
+     "date": "2026-12-23",
+     "area": 8,
+     "area_name": "LC Study Rooms",
+     "room_id": 64,
+     "room": "LC-08",
+     "start": "18:30",
+     "end": "24:00",
+     "type": "H",
+     "status": "unbookable",
+     "entry_id": 2304037
+    },
+    {
+     "date": "2026-12-23",
+     "area": 8,
+     "area_name": "LC Study Rooms",
+     "room_id": 65,
+     "room": "LC-09",
+     "start": "18:30",
+     "end": "24:00",
+     "type": "H",
+     "status": "unbookable",
+     "entry_id": 2304062
+    },
+    {
+     "date": "2026-12-23",
+     "area": 8,
+     "area_name": "LC Study Rooms",
+     "room_id": 66,
+     "room": "LC-10",
+     "start": "18:30",
+     "end": "24:00",
+     "type": "H",
+     "status": "unbookable",
+     "entry_id": 2304087
+    },
+    {
+     "date": "2026-12-23",
+     "area": 8,
+     "area_name": "LC Study Rooms",
+     "room_id": 67,
+     "room": "LC-11",
+     "start": "18:30",
+     "end": "24:00",
+     "type": "H",
+     "status": "unbookable",
+     "entry_id": 2304112
+    },
+    {
+     "date": "2026-12-23",
+     "area": 8,
+     "area_name": "LC Study Rooms",
+     "room_id": 68,
+     "room": "LC-12",
+     "start": "18:30",
+     "end": "24:00",
+     "type": "H",
+     "status": "unbookable",
+     "entry_id": 2304137
+    },
+    {
+     "date": "2026-12-23",
+     "area": 8,
+     "area_name": "LC Study Rooms",
+     "room_id": 69,
+     "room": "LC-13",
+     "start": "18:30",
+     "end": "24:00",
+     "type": "H",
+     "status": "unbookable",
+     "entry_id": 2304162
+    },
+    {
+     "date": "2026-12-23",
+     "area": 8,
+     "area_name": "LC Study Rooms",
+     "room_id": 70,
+     "room": "LC-14",
+     "start": "18:30",
+     "end": "24:00",
+     "type": "H",
+     "status": "unbookable",
+     "entry_id": 2304187
+    },
+    {
+     "date": "2026-12-23",
+     "area": 8,
+     "area_name": "LC Study Rooms",
+     "room_id": 71,
+     "room": "LC-15",
+     "start": "18:30",
+     "end": "24:00",
+     "type": "H",
+     "status": "unbookable",
+     "entry_id": 2304212
+    },
+    {
+     "date": "2026-12-23",
+     "area": 8,
+     "area_name": "LC Study Rooms",
+     "room_id": 72,
+     "room": "LC-16",
+     "start": "18:30",
+     "end": "24:00",
+     "type": "H",
+     "status": "unbookable",
+     "entry_id": 2304237
+    },
+    {
+     "date": "2026-12-23",
+     "area": 8,
+     "area_name": "LC Study Rooms",
+     "room_id": 73,
+     "room": "LC-17",
+     "start": "18:30",
+     "end": "24:00",
+     "type": "H",
+     "status": "unbookable",
+     "entry_id": 2304262
+    },
+    {
+     "date": "2026-12-23",
+     "area": 8,
+     "area_name": "LC Study Rooms",
+     "room_id": 108,
+     "room": "LC-18",
+     "start": "18:30",
+     "end": "24:00",
+     "type": "H",
+     "status": "unbookable",
+     "entry_id": 2304287
+    }
+   ]
+  },
+  {
+   "date": "2026-12-23",
+   "area": 20,
+   "area_name": "Study Pods",
+   "resolution": 1800,
+   "open": "08:00",
+   "close": "22:30",
+   "rooms": [
+    {
+     "id": 112,
+     "name": "POD-01",
+     "capacity": 4
+    },
+    {
+     "id": 113,
+     "name": "POD-02",
+     "capacity": 2
+    },
+    {
+     "id": 114,
+     "name": "POD-03",
+     "capacity": 2
+    },
+    {
+     "id": 115,
+     "name": "POD-04",
+     "capacity": 1
+    },
+    {
+     "id": 116,
+     "name": "POD-05",
+     "capacity": 1
+    },
+    {
+     "id": 117,
+     "name": "POD-06",
+     "capacity": 1
+    },
+    {
+     "id": 118,
+     "name": "POD-07",
+     "capacity": 2
+    },
+    {
+     "id": 119,
+     "name": "POD-08",
+     "capacity": 2
+    },
+    {
+     "id": 120,
+     "name": "POD-09",
+     "capacity": 4
+    }
+   ],
+   "bookings": [
+    {
+     "date": "2026-12-23",
+     "area": 20,
+     "area_name": "Study Pods",
+     "room_id": 112,
+     "room": "POD-01",
+     "start": "08:00",
+     "end": "09:00",
+     "type": "H",
+     "status": "unbookable",
+     "entry_id": 2303177
+    },
+    {
+     "date": "2026-12-23",
+     "area": 20,
+     "area_name": "Study Pods",
+     "room_id": 113,
+     "room": "POD-02",
+     "start": "08:00",
+     "end": "09:00",
+     "type": "H",
+     "status": "unbookable",
+     "entry_id": 2303202
+    },
+    {
+     "date": "2026-12-23",
+     "area": 20,
+     "area_name": "Study Pods",
+     "room_id": 114,
+     "room": "POD-03",
+     "start": "08:00",
+     "end": "09:00",
+     "type": "H",
+     "status": "unbookable",
+     "entry_id": 2303227
+    },
+    {
+     "date": "2026-12-23",
+     "area": 20,
+     "area_name": "Study Pods",
+     "room_id": 115,
+     "room": "POD-04",
+     "start": "08:00",
+     "end": "09:00",
+     "type": "H",
+     "status": "unbookable",
+     "entry_id": 2303252
+    },
+    {
+     "date": "2026-12-23",
+     "area": 20,
+     "area_name": "Study Pods",
+     "room_id": 116,
+     "room": "POD-05",
+     "start": "08:00",
+     "end": "09:00",
+     "type": "H",
+     "status": "unbookable",
+     "entry_id": 2303277
+    },
+    {
+     "date": "2026-12-23",
+     "area": 20,
+     "area_name": "Study Pods",
+     "room_id": 117,
+     "room": "POD-06",
+     "start": "08:00",
+     "end": "09:00",
+     "type": "H",
+     "status": "unbookable",
+     "entry_id": 2303302
+    },
+    {
+     "date": "2026-12-23",
+     "area": 20,
+     "area_name": "Study Pods",
+     "room_id": 118,
+     "room": "POD-07",
+     "start": "08:00",
+     "end": "09:00",
+     "type": "H",
+     "status": "unbookable",
+     "entry_id": 2303327
+    },
+    {
+     "date": "2026-12-23",
+     "area": 20,
+     "area_name": "Study Pods",
+     "room_id": 119,
+     "room": "POD-08",
+     "start": "08:00",
+     "end": "09:00",
+     "type": "H",
+     "status": "unbookable",
+     "entry_id": 2303352
+    },
+    {
+     "date": "2026-12-23",
+     "area": 20,
+     "area_name": "Study Pods",
+     "room_id": 120,
+     "room": "POD-09",
+     "start": "08:00",
+     "end": "09:00",
+     "type": "H",
+     "status": "unbookable",
+     "entry_id": 2303377
+    },
+    {
+     "date": "2026-12-23",
+     "area": 20,
+     "area_name": "Study Pods",
+     "room_id": 112,
+     "room": "POD-01",
+     "start": "18:30",
+     "end": "22:30",
+     "type": "H",
+     "status": "unbookable",
+     "entry_id": 2311786
+    },
+    {
+     "date": "2026-12-23",
+     "area": 20,
+     "area_name": "Study Pods",
+     "room_id": 113,
+     "room": "POD-02",
+     "start": "18:30",
+     "end": "22:30",
+     "type": "H",
+     "status": "unbookable",
+     "entry_id": 2311811
+    },
+    {
+     "date": "2026-12-23",
+     "area": 20,
+     "area_name": "Study Pods",
+     "room_id": 114,
+     "room": "POD-03",
+     "start": "18:30",
+     "end": "22:30",
+     "type": "H",
+     "status": "unbookable",
+     "entry_id": 2311836
+    },
+    {
+     "date": "2026-12-23",
+     "area": 20,
+     "area_name": "Study Pods",
+     "room_id": 115,
+     "room": "POD-04",
+     "start": "18:30",
+     "end": "22:30",
+     "type": "H",
+     "status": "unbookable",
+     "entry_id": 2311861
+    },
+    {
+     "date": "2026-12-23",
+     "area": 20,
+     "area_name": "Study Pods",
+     "room_id": 116,
+     "room": "POD-05",
+     "start": "18:30",
+     "end": "22:30",
+     "type": "H",
+     "status": "unbookable",
+     "entry_id": 2311886
+    },
+    {
+     "date": "2026-12-23",
+     "area": 20,
+     "area_name": "Study Pods",
+     "room_id": 117,
+     "room": "POD-06",
+     "start": "18:30",
+     "end": "22:30",
+     "type": "H",
+     "status": "unbookable",
+     "entry_id": 2311911
+    },
+    {
+     "date": "2026-12-23",
+     "area": 20,
+     "area_name": "Study Pods",
+     "room_id": 118,
+     "room": "POD-07",
+     "start": "18:30",
+     "end": "22:30",
+     "type": "H",
+     "status": "unbookable",
+     "entry_id": 2311936
+    },
+    {
+     "date": "2026-12-23",
+     "area": 20,
+     "area_name": "Study Pods",
+     "room_id": 119,
+     "room": "POD-08",
+     "start": "18:30",
+     "end": "22:30",
+     "type": "H",
+     "status": "unbookable",
+     "entry_id": 2311961
+    },
+    {
+     "date": "2026-12-23",
+     "area": 20,
+     "area_name": "Study Pods",
+     "room_id": 120,
+     "room": "POD-09",
+     "start": "18:30",
+     "end": "22:30",
+     "type": "H",
+     "status": "unbookable",
+     "entry_id": 2311986
+    }
+   ]
+  }
+ ]
+}
