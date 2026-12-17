@@ -1,6 +1,6 @@
 {
  "date": "2026-12-18",
- "fetched_at": "2026-12-17T21:00:04+08:00",
+ "fetched_at": "2026-12-17T21:30:05+08:00",
  "areas": [
   {
    "date": "2026-12-18",
@@ -333,6 +333,18 @@
      "type": "U",
      "status": "booked",
      "entry_id": 2316248
+    },
+    {
+     "date": "2026-12-18",
+     "area": 3,
+     "area_name": "Group Study Rooms",
+     "room_id": 12,
+     "room": "LG1-363",
+     "start": "10:30",
+     "end": "12:30",
+     "type": "U",
+     "status": "booked",
+     "entry_id": 2317798
     },
     {
      "date": "2026-12-18",
@@ -909,6 +921,18 @@
      "type": "T",
      "status": "booked",
      "entry_id": 2317008
+    },
+    {
+     "date": "2026-12-18",
+     "area": 3,
+     "area_name": "Group Study Rooms",
+     "room_id": 94,
+     "room": "LG3-08",
+     "start": "16:00",
+     "end": "18:00",
+     "type": "U",
+     "status": "booked",
+     "entry_id": 2317803
     },
     {
      "date": "2026-12-18",
@@ -1944,6 +1968,18 @@
      "type": "U",
      "status": "booked",
      "entry_id": 2317738
+    },
+    {
+     "date": "2026-12-18",
+     "area": 20,
+     "area_name": "Study Pods",
+     "room_id": 114,
+     "room": "POD-03",
+     "start": "10:30",
+     "end": "12:30",
+     "type": "U",
+     "status": "booked",
+     "entry_id": 2317799
     },
     {
      "date": "2026-12-18",
