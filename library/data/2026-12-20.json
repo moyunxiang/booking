@@ -1,6 +1,6 @@
 {
  "date": "2026-12-20",
- "fetched_at": "2026-12-19T23:39:37+08:00",
+ "fetched_at": "2026-12-20T19:34:52+08:00",
  "areas": [
   {
    "date": "2026-12-20",
@@ -686,13 +686,13 @@
      "date": "2026-12-20",
      "area": 3,
      "area_name": "Group Study Rooms",
-     "room_id": 11,
-     "room": "1-352",
-     "start": "14:00",
-     "end": "16:00",
+     "room_id": 12,
+     "room": "LG1-363",
+     "start": "13:30",
+     "end": "15:30",
      "type": "U",
      "status": "booked",
-     "entry_id": 2314043
+     "entry_id": 2318264
     },
     {
      "date": "2026-12-20",
@@ -734,13 +734,25 @@
      "date": "2026-12-20",
      "area": 3,
      "area_name": "Group Study Rooms",
-     "room_id": 11,
-     "room": "1-352",
-     "start": "16:00",
-     "end": "18:00",
+     "room_id": 12,
+     "room": "LG1-363",
+     "start": "15:30",
+     "end": "17:30",
      "type": "U",
      "status": "booked",
-     "entry_id": 2314039
+     "entry_id": 2318265
+    },
+    {
+     "date": "2026-12-20",
+     "area": 3,
+     "area_name": "Group Study Rooms",
+     "room_id": 90,
+     "room": "LG1-327",
+     "start": "16:00",
+     "end": "18:00",
+     "type": "T",
+     "status": "booked",
+     "entry_id": 2318263
     },
     {
      "date": "2026-12-20",
@@ -753,6 +765,18 @@
      "type": "U",
      "status": "booked",
      "entry_id": 2318252
+    },
+    {
+     "date": "2026-12-20",
+     "area": 3,
+     "area_name": "Group Study Rooms",
+     "room_id": 31,
+     "room": "LG4-08",
+     "start": "17:00",
+     "end": "18:30",
+     "type": "U",
+     "status": "booked",
+     "entry_id": 2318271
     },
     {
      "date": "2026-12-20",
@@ -1515,6 +1539,114 @@
      "type": "U",
      "status": "booked",
      "entry_id": 2317915
+    },
+    {
+     "date": "2026-12-20",
+     "area": 8,
+     "area_name": "LC Study Rooms",
+     "room_id": 72,
+     "room": "LC-16",
+     "start": "13:00",
+     "end": "15:00",
+     "type": "U",
+     "status": "booked",
+     "entry_id": 2318257
+    },
+    {
+     "date": "2026-12-20",
+     "area": 8,
+     "area_name": "LC Study Rooms",
+     "room_id": 58,
+     "room": "LC-02",
+     "start": "14:00",
+     "end": "16:00",
+     "type": "U",
+     "status": "booked",
+     "entry_id": 2318266
+    },
+    {
+     "date": "2026-12-20",
+     "area": 8,
+     "area_name": "LC Study Rooms",
+     "room_id": 62,
+     "room": "LC-06",
+     "start": "14:30",
+     "end": "16:30",
+     "type": "U",
+     "status": "booked",
+     "entry_id": 2318261
+    },
+    {
+     "date": "2026-12-20",
+     "area": 8,
+     "area_name": "LC Study Rooms",
+     "room_id": 61,
+     "room": "LC-05",
+     "start": "15:00",
+     "end": "17:00",
+     "type": "U",
+     "status": "booked",
+     "entry_id": 2318258
+    },
+    {
+     "date": "2026-12-20",
+     "area": 8,
+     "area_name": "LC Study Rooms",
+     "room_id": 64,
+     "room": "LC-08",
+     "start": "15:00",
+     "end": "15:30",
+     "type": "U",
+     "status": "booked",
+     "entry_id": 2318268
+    },
+    {
+     "date": "2026-12-20",
+     "area": 8,
+     "area_name": "LC Study Rooms",
+     "room_id": 62,
+     "room": "LC-06",
+     "start": "16:30",
+     "end": "18:30",
+     "type": "U",
+     "status": "booked",
+     "entry_id": 2318262
+    },
+    {
+     "date": "2026-12-20",
+     "area": 8,
+     "area_name": "LC Study Rooms",
+     "room_id": 60,
+     "room": "LC-04",
+     "start": "17:00",
+     "end": "18:30",
+     "type": "U",
+     "status": "booked",
+     "entry_id": 2318272
+    },
+    {
+     "date": "2026-12-20",
+     "area": 8,
+     "area_name": "LC Study Rooms",
+     "room_id": 65,
+     "room": "LC-09",
+     "start": "17:00",
+     "end": "18:30",
+     "type": "U",
+     "status": "booked",
+     "entry_id": 2318259
+    },
+    {
+     "date": "2026-12-20",
+     "area": 8,
+     "area_name": "LC Study Rooms",
+     "room_id": 68,
+     "room": "LC-12",
+     "start": "18:00",
+     "end": "18:30",
+     "type": "U",
+     "status": "booked",
+     "entry_id": 2318273
     },
     {
      "date": "2026-12-20",
