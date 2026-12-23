@@ -1,6 +1,6 @@
 {
  "date": "2026-12-23",
- "fetched_at": "2026-12-23T12:30:02+08:00",
+ "fetched_at": "2026-12-23T13:00:05+08:00",
  "areas": [
   {
    "date": "2026-12-23",
@@ -801,6 +801,18 @@
      "type": "U",
      "status": "booked",
      "entry_id": 2318445
+    },
+    {
+     "date": "2026-12-23",
+     "area": 3,
+     "area_name": "Group Study Rooms",
+     "room_id": 93,
+     "room": "LG3-04",
+     "start": "14:00",
+     "end": "15:30",
+     "type": "R",
+     "status": "booked",
+     "entry_id": 2318447
     },
     {
      "date": "2026-12-23",
@@ -2064,6 +2076,18 @@
      "type": "T",
      "status": "booked",
      "entry_id": 2318407
+    },
+    {
+     "date": "2026-12-23",
+     "area": 20,
+     "area_name": "Study Pods",
+     "room_id": 116,
+     "room": "POD-05",
+     "start": "15:00",
+     "end": "16:30",
+     "type": "U",
+     "status": "booked",
+     "entry_id": 2318446
     },
     {
      "date": "2026-12-23",
