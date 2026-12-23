@@ -1,6 +1,6 @@
 {
  "date": "2026-12-29",
- "fetched_at": "2026-12-23T17:00:04+08:00",
+ "fetched_at": "2026-12-23T18:30:05+08:00",
  "areas": [
   {
    "date": "2026-12-29",
@@ -33,6 +33,18 @@
      "type": "R",
      "status": "booked",
      "entry_id": 2317054
+    },
+    {
+     "date": "2026-12-29",
+     "area": 14,
+     "area_name": "3D Printers",
+     "room_id": 102,
+     "room": "Printer 2 (Multi-colour)",
+     "start": "09:30",
+     "end": "10:30",
+     "type": "U",
+     "status": "booked",
+     "entry_id": 2318464
     },
     {
      "date": "2026-12-29",
