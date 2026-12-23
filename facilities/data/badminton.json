@@ -3,7 +3,7 @@
  "id": "3",
  "name": "羽毛球",
  "en": "Badminton",
- "fetched_at": "2026-12-23T12:15:05+08:00",
+ "fetched_at": "2026-12-23T13:15:05+08:00",
  "days": [
   {
    "date": "2026-12-23",
@@ -1754,7 +1754,7 @@
       },
       {
        "start": "10:00",
-       "available": true
+       "available": false
       },
       {
        "start": "11:00",
@@ -2743,7 +2743,7 @@
       },
       {
        "start": "11:00",
-       "available": true
+       "available": false
       },
       {
        "start": "12:00",
@@ -3165,7 +3165,7 @@
       },
       {
        "start": "19:00",
-       "available": true
+       "available": false
       },
       {
        "start": "20:00",
@@ -3173,7 +3173,7 @@
       },
       {
        "start": "21:00",
-       "available": true
+       "available": false
       }
      ]
     }
