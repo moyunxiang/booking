@@ -3,7 +3,7 @@
  "id": "2",
  "name": "篮球",
  "en": "Basketball",
- "fetched_at": "2026-12-24T11:15:06+08:00",
+ "fetched_at": "2026-12-24T12:21:34+08:00",
  "days": [
   {
    "date": "2026-12-24",
@@ -61,7 +61,7 @@
       },
       {
        "start": "12:00",
-       "available": true
+       "available": false
       },
       {
        "start": "13:00",
@@ -138,7 +138,7 @@
       },
       {
        "start": "15:00",
-       "available": true
+       "available": false
       },
       {
        "start": "16:00",
@@ -485,7 +485,7 @@
       },
       {
        "start": "15:00",
-       "available": true
+       "available": false
       },
       {
        "start": "16:00",
@@ -664,12 +664,20 @@
      "id": 6,
      "name": "Basketball Court A (half court)",
      "location": "SPORTS - LG1",
+     "available": false,
+     "indoor": true,
+     "slots": null
+    },
+    {
+     "id": 7,
+     "name": "Basketball Court B (half court)",
+     "location": "SPORTS - LG1",
      "available": true,
      "indoor": true,
      "slots": [
       {
        "start": "08:00",
-       "available": true
+       "available": false
       },
       {
        "start": "09:00",
@@ -685,7 +693,7 @@
       },
       {
        "start": "12:00",
-       "available": false
+       "available": true
       },
       {
        "start": "13:00",
@@ -724,14 +732,6 @@
        "available": false
       }
      ]
-    },
-    {
-     "id": 7,
-     "name": "Basketball Court B (half court)",
-     "location": "SPORTS - LG1",
-     "available": false,
-     "indoor": true,
-     "slots": null
     },
     {
      "id": 88,
@@ -1128,7 +1128,7 @@
       },
       {
        "start": "16:00",
-       "available": false
+       "available": true
       },
       {
        "start": "17:00",
@@ -1247,7 +1247,7 @@
       },
       {
        "start": "12:00",
-       "available": false
+       "available": true
       },
       {
        "start": "13:00",
@@ -1520,11 +1520,11 @@
       },
       {
        "start": "11:00",
-       "available": true
+       "available": false
       },
       {
        "start": "12:00",
-       "available": true
+       "available": false
       },
       {
        "start": "13:00",
