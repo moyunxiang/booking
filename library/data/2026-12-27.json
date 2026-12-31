@@ -1,6 +1,6 @@
 {
  "date": "2026-12-27",
- "fetched_at": "2026-12-24T07:34:47+08:00",
+ "fetched_at": "2026-12-27T09:00:01+08:00",
  "areas": [
   {
    "date": "2026-12-27",
@@ -657,6 +657,54 @@
      "type": "H",
      "status": "unbookable",
      "entry_id": 2307096
+    },
+    {
+     "date": "2026-12-27",
+     "area": 3,
+     "area_name": "Group Study Rooms",
+     "room_id": 37,
+     "room": "LG1-355",
+     "start": "13:30",
+     "end": "15:30",
+     "type": "U",
+     "status": "booked",
+     "entry_id": 2318607
+    },
+    {
+     "date": "2026-12-27",
+     "area": 3,
+     "area_name": "Group Study Rooms",
+     "room_id": 29,
+     "room": "LG1-362",
+     "start": "13:30",
+     "end": "15:00",
+     "type": "U",
+     "status": "booked",
+     "entry_id": 2318606
+    },
+    {
+     "date": "2026-12-27",
+     "area": 3,
+     "area_name": "Group Study Rooms",
+     "room_id": 14,
+     "room": "LG3-16",
+     "start": "16:00",
+     "end": "18:00",
+     "type": "U",
+     "status": "booked",
+     "entry_id": 2318613
+    },
+    {
+     "date": "2026-12-27",
+     "area": 3,
+     "area_name": "Group Study Rooms",
+     "room_id": 14,
+     "room": "LG3-16",
+     "start": "18:00",
+     "end": "18:30",
+     "type": "U",
+     "status": "booked",
+     "entry_id": 2318614
     },
     {
      "date": "2026-12-27",
@@ -1388,6 +1436,18 @@
      "date": "2026-12-27",
      "area": 8,
      "area_name": "LC Study Rooms",
+     "room_id": 73,
+     "room": "LC-17",
+     "start": "16:30",
+     "end": "18:30",
+     "type": "U",
+     "status": "booked",
+     "entry_id": 2318591
+    },
+    {
+     "date": "2026-12-27",
+     "area": 8,
+     "area_name": "LC Study Rooms",
      "room_id": 57,
      "room": "LC-01",
      "start": "18:30",
@@ -1667,7 +1727,7 @@
      "end": "13:00",
      "type": "H",
      "status": "unbookable",
-     "entry_id": 2306365
+     "entry_id": 2318476
     },
     {
      "date": "2026-12-27",
@@ -1679,7 +1739,7 @@
      "end": "13:00",
      "type": "H",
      "status": "unbookable",
-     "entry_id": 2306376
+     "entry_id": 2318482
     },
     {
      "date": "2026-12-27",
@@ -1691,7 +1751,7 @@
      "end": "13:00",
      "type": "H",
      "status": "unbookable",
-     "entry_id": 2306387
+     "entry_id": 2318488
     },
     {
      "date": "2026-12-27",
@@ -1703,7 +1763,7 @@
      "end": "13:00",
      "type": "H",
      "status": "unbookable",
-     "entry_id": 2306398
+     "entry_id": 2318494
     },
     {
      "date": "2026-12-27",
@@ -1715,7 +1775,7 @@
      "end": "13:00",
      "type": "H",
      "status": "unbookable",
-     "entry_id": 2306409
+     "entry_id": 2318500
     },
     {
      "date": "2026-12-27",
@@ -1727,7 +1787,7 @@
      "end": "13:00",
      "type": "H",
      "status": "unbookable",
-     "entry_id": 2306420
+     "entry_id": 2318506
     },
     {
      "date": "2026-12-27",
@@ -1739,7 +1799,7 @@
      "end": "13:00",
      "type": "H",
      "status": "unbookable",
-     "entry_id": 2306431
+     "entry_id": 2318512
     },
     {
      "date": "2026-12-27",
@@ -1751,7 +1811,7 @@
      "end": "13:00",
      "type": "H",
      "status": "unbookable",
-     "entry_id": 2306442
+     "entry_id": 2318518
     },
     {
      "date": "2026-12-27",
@@ -1763,7 +1823,7 @@
      "end": "13:00",
      "type": "H",
      "status": "unbookable",
-     "entry_id": 2306453
+     "entry_id": 2318524
     },
     {
      "date": "2026-12-27",

@@ -3,7 +3,7 @@
  "id": "2",
  "name": "篮球",
  "en": "Basketball",
- "fetched_at": "2026-12-27T07:15:38+08:00",
+ "fetched_at": "2026-12-27T21:30:20+08:00",
  "days": [
   {
    "date": "2026-12-27",
@@ -81,17 +81,135 @@
      "id": 41,
      "name": "Basketball Court (Outdoor)",
      "location": "SPORTS - Seafront",
-     "available": false,
+     "available": true,
      "indoor": false,
-     "slots": null
+     "slots": [
+      {
+       "start": "07:00",
+       "available": true
+      },
+      {
+       "start": "08:00",
+       "available": true
+      },
+      {
+       "start": "09:00",
+       "available": true
+      },
+      {
+       "start": "10:00",
+       "available": true
+      },
+      {
+       "start": "11:00",
+       "available": true
+      },
+      {
+       "start": "12:00",
+       "available": true
+      },
+      {
+       "start": "13:00",
+       "available": true
+      },
+      {
+       "start": "14:00",
+       "available": false
+      },
+      {
+       "start": "15:00",
+       "available": false
+      },
+      {
+       "start": "16:00",
+       "available": true
+      },
+      {
+       "start": "17:00",
+       "available": true
+      },
+      {
+       "start": "18:00",
+       "available": true
+      },
+      {
+       "start": "19:00",
+       "available": true
+      },
+      {
+       "start": "20:00",
+       "available": true
+      },
+      {
+       "start": "21:00",
+       "available": true
+      }
+     ]
     },
     {
      "id": 102,
      "name": "Basketball Court A (half court)",
      "location": "SPORTS - Seafront",
-     "available": false,
+     "available": true,
      "indoor": true,
-     "slots": null
+     "slots": [
+      {
+       "start": "08:00",
+       "available": true
+      },
+      {
+       "start": "09:00",
+       "available": false
+      },
+      {
+       "start": "10:00",
+       "available": false
+      },
+      {
+       "start": "11:00",
+       "available": false
+      },
+      {
+       "start": "12:00",
+       "available": false
+      },
+      {
+       "start": "13:00",
+       "available": false
+      },
+      {
+       "start": "14:00",
+       "available": false
+      },
+      {
+       "start": "15:00",
+       "available": false
+      },
+      {
+       "start": "16:00",
+       "available": false
+      },
+      {
+       "start": "17:00",
+       "available": false
+      },
+      {
+       "start": "18:00",
+       "available": false
+      },
+      {
+       "start": "19:00",
+       "available": false
+      },
+      {
+       "start": "20:00",
+       "available": false
+      },
+      {
+       "start": "21:00",
+       "available": false
+      }
+     ]
     }
    ]
   },
@@ -102,17 +220,131 @@
      "id": 6,
      "name": "Basketball Court A (half court)",
      "location": "SPORTS - LG1",
-     "available": false,
+     "available": true,
      "indoor": true,
-     "slots": null
+     "slots": [
+      {
+       "start": "08:00",
+       "available": true
+      },
+      {
+       "start": "09:00",
+       "available": false
+      },
+      {
+       "start": "10:00",
+       "available": false
+      },
+      {
+       "start": "11:00",
+       "available": false
+      },
+      {
+       "start": "12:00",
+       "available": false
+      },
+      {
+       "start": "13:00",
+       "available": false
+      },
+      {
+       "start": "14:00",
+       "available": false
+      },
+      {
+       "start": "15:00",
+       "available": false
+      },
+      {
+       "start": "16:00",
+       "available": false
+      },
+      {
+       "start": "17:00",
+       "available": false
+      },
+      {
+       "start": "18:00",
+       "available": false
+      },
+      {
+       "start": "19:00",
+       "available": false
+      },
+      {
+       "start": "20:00",
+       "available": false
+      },
+      {
+       "start": "21:00",
+       "available": false
+      }
+     ]
     },
     {
      "id": 7,
      "name": "Basketball Court B (half court)",
      "location": "SPORTS - LG1",
-     "available": false,
+     "available": true,
      "indoor": true,
-     "slots": null
+     "slots": [
+      {
+       "start": "08:00",
+       "available": true
+      },
+      {
+       "start": "09:00",
+       "available": false
+      },
+      {
+       "start": "10:00",
+       "available": true
+      },
+      {
+       "start": "11:00",
+       "available": false
+      },
+      {
+       "start": "12:00",
+       "available": false
+      },
+      {
+       "start": "13:00",
+       "available": false
+      },
+      {
+       "start": "14:00",
+       "available": false
+      },
+      {
+       "start": "15:00",
+       "available": false
+      },
+      {
+       "start": "16:00",
+       "available": false
+      },
+      {
+       "start": "17:00",
+       "available": false
+      },
+      {
+       "start": "18:00",
+       "available": false
+      },
+      {
+       "start": "19:00",
+       "available": false
+      },
+      {
+       "start": "20:00",
+       "available": false
+      },
+      {
+       "start": "21:00",
+       "available": false
+      }
+     ]
     },
     {
      "id": 88,
@@ -126,17 +358,135 @@
      "id": 41,
      "name": "Basketball Court (Outdoor)",
      "location": "SPORTS - Seafront",
-     "available": false,
+     "available": true,
      "indoor": false,
-     "slots": null
+     "slots": [
+      {
+       "start": "07:00",
+       "available": true
+      },
+      {
+       "start": "08:00",
+       "available": true
+      },
+      {
+       "start": "09:00",
+       "available": true
+      },
+      {
+       "start": "10:00",
+       "available": true
+      },
+      {
+       "start": "11:00",
+       "available": true
+      },
+      {
+       "start": "12:00",
+       "available": true
+      },
+      {
+       "start": "13:00",
+       "available": true
+      },
+      {
+       "start": "14:00",
+       "available": true
+      },
+      {
+       "start": "15:00",
+       "available": true
+      },
+      {
+       "start": "16:00",
+       "available": true
+      },
+      {
+       "start": "17:00",
+       "available": true
+      },
+      {
+       "start": "18:00",
+       "available": true
+      },
+      {
+       "start": "19:00",
+       "available": true
+      },
+      {
+       "start": "20:00",
+       "available": true
+      },
+      {
+       "start": "21:00",
+       "available": true
+      }
+     ]
     },
     {
      "id": 102,
      "name": "Basketball Court A (half court)",
      "location": "SPORTS - Seafront",
-     "available": false,
+     "available": true,
      "indoor": true,
-     "slots": null
+     "slots": [
+      {
+       "start": "08:00",
+       "available": true
+      },
+      {
+       "start": "09:00",
+       "available": true
+      },
+      {
+       "start": "10:00",
+       "available": false
+      },
+      {
+       "start": "11:00",
+       "available": false
+      },
+      {
+       "start": "12:00",
+       "available": false
+      },
+      {
+       "start": "13:00",
+       "available": false
+      },
+      {
+       "start": "14:00",
+       "available": false
+      },
+      {
+       "start": "15:00",
+       "available": false
+      },
+      {
+       "start": "16:00",
+       "available": false
+      },
+      {
+       "start": "17:00",
+       "available": false
+      },
+      {
+       "start": "18:00",
+       "available": false
+      },
+      {
+       "start": "19:00",
+       "available": false
+      },
+      {
+       "start": "20:00",
+       "available": false
+      },
+      {
+       "start": "21:00",
+       "available": false
+      }
+     ]
     }
    ]
   },
@@ -155,9 +505,66 @@
      "id": 7,
      "name": "Basketball Court B (half court)",
      "location": "SPORTS - LG1",
-     "available": false,
+     "available": true,
      "indoor": true,
-     "slots": null
+     "slots": [
+      {
+       "start": "08:00",
+       "available": true
+      },
+      {
+       "start": "09:00",
+       "available": false
+      },
+      {
+       "start": "10:00",
+       "available": false
+      },
+      {
+       "start": "11:00",
+       "available": false
+      },
+      {
+       "start": "12:00",
+       "available": true
+      },
+      {
+       "start": "13:00",
+       "available": false
+      },
+      {
+       "start": "14:00",
+       "available": false
+      },
+      {
+       "start": "15:00",
+       "available": false
+      },
+      {
+       "start": "16:00",
+       "available": false
+      },
+      {
+       "start": "17:00",
+       "available": false
+      },
+      {
+       "start": "18:00",
+       "available": false
+      },
+      {
+       "start": "19:00",
+       "available": false
+      },
+      {
+       "start": "20:00",
+       "available": false
+      },
+      {
+       "start": "21:00",
+       "available": false
+      }
+     ]
     },
     {
      "id": 88,
@@ -171,17 +578,135 @@
      "id": 41,
      "name": "Basketball Court (Outdoor)",
      "location": "SPORTS - Seafront",
-     "available": false,
+     "available": true,
      "indoor": false,
-     "slots": null
+     "slots": [
+      {
+       "start": "07:00",
+       "available": true
+      },
+      {
+       "start": "08:00",
+       "available": true
+      },
+      {
+       "start": "09:00",
+       "available": true
+      },
+      {
+       "start": "10:00",
+       "available": true
+      },
+      {
+       "start": "11:00",
+       "available": true
+      },
+      {
+       "start": "12:00",
+       "available": true
+      },
+      {
+       "start": "13:00",
+       "available": true
+      },
+      {
+       "start": "14:00",
+       "available": true
+      },
+      {
+       "start": "15:00",
+       "available": true
+      },
+      {
+       "start": "16:00",
+       "available": true
+      },
+      {
+       "start": "17:00",
+       "available": true
+      },
+      {
+       "start": "18:00",
+       "available": true
+      },
+      {
+       "start": "19:00",
+       "available": true
+      },
+      {
+       "start": "20:00",
+       "available": true
+      },
+      {
+       "start": "21:00",
+       "available": true
+      }
+     ]
     },
     {
      "id": 102,
      "name": "Basketball Court A (half court)",
      "location": "SPORTS - Seafront",
-     "available": false,
+     "available": true,
      "indoor": true,
-     "slots": null
+     "slots": [
+      {
+       "start": "08:00",
+       "available": true
+      },
+      {
+       "start": "09:00",
+       "available": true
+      },
+      {
+       "start": "10:00",
+       "available": false
+      },
+      {
+       "start": "11:00",
+       "available": true
+      },
+      {
+       "start": "12:00",
+       "available": true
+      },
+      {
+       "start": "13:00",
+       "available": false
+      },
+      {
+       "start": "14:00",
+       "available": false
+      },
+      {
+       "start": "15:00",
+       "available": false
+      },
+      {
+       "start": "16:00",
+       "available": false
+      },
+      {
+       "start": "17:00",
+       "available": true
+      },
+      {
+       "start": "18:00",
+       "available": false
+      },
+      {
+       "start": "19:00",
+       "available": false
+      },
+      {
+       "start": "20:00",
+       "available": false
+      },
+      {
+       "start": "21:00",
+       "available": false
+      }
+     ]
     }
    ]
   },
