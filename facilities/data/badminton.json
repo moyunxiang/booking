@@ -3,475 +3,11 @@
  "id": "3",
  "name": "羽毛球",
  "en": "Badminton",
- "fetched_at": "2027-01-01T10:15:04+08:00",
+ "fetched_at": "2027-01-01T11:15:04+08:00",
  "days": [
   {
    "date": "2027-01-01",
-   "courts": [
-    {
-     "id": 2,
-     "name": "Badminton Court 1",
-     "location": "SPORTS - LG1",
-     "available": true,
-     "indoor": true,
-     "slots": [
-      {
-       "start": "08:00",
-       "available": false
-      },
-      {
-       "start": "09:00",
-       "available": false
-      },
-      {
-       "start": "10:00",
-       "available": false
-      },
-      {
-       "start": "11:00",
-       "available": false
-      },
-      {
-       "start": "12:00",
-       "available": true
-      },
-      {
-       "start": "13:00",
-       "available": false
-      },
-      {
-       "start": "14:00",
-       "available": false
-      },
-      {
-       "start": "15:00",
-       "available": false
-      },
-      {
-       "start": "16:00",
-       "available": false
-      },
-      {
-       "start": "17:00",
-       "available": false
-      },
-      {
-       "start": "18:00",
-       "available": false
-      },
-      {
-       "start": "19:00",
-       "available": false
-      },
-      {
-       "start": "20:00",
-       "available": false
-      },
-      {
-       "start": "21:00",
-       "available": false
-      }
-     ]
-    },
-    {
-     "id": 3,
-     "name": "Badminton Court 2",
-     "location": "SPORTS - LG1",
-     "available": true,
-     "indoor": true,
-     "slots": [
-      {
-       "start": "08:00",
-       "available": true
-      },
-      {
-       "start": "09:00",
-       "available": true
-      },
-      {
-       "start": "10:00",
-       "available": false
-      },
-      {
-       "start": "11:00",
-       "available": false
-      },
-      {
-       "start": "12:00",
-       "available": true
-      },
-      {
-       "start": "13:00",
-       "available": false
-      },
-      {
-       "start": "14:00",
-       "available": false
-      },
-      {
-       "start": "15:00",
-       "available": true
-      },
-      {
-       "start": "16:00",
-       "available": false
-      },
-      {
-       "start": "17:00",
-       "available": false
-      },
-      {
-       "start": "18:00",
-       "available": false
-      },
-      {
-       "start": "19:00",
-       "available": false
-      },
-      {
-       "start": "20:00",
-       "available": false
-      },
-      {
-       "start": "21:00",
-       "available": true
-      }
-     ]
-    },
-    {
-     "id": 4,
-     "name": "Badminton Court 3",
-     "location": "SPORTS - LG1",
-     "available": false,
-     "indoor": true,
-     "slots": null
-    },
-    {
-     "id": 5,
-     "name": "Badminton Court 4",
-     "location": "SPORTS - LG1",
-     "available": true,
-     "indoor": true,
-     "slots": [
-      {
-       "start": "08:00",
-       "available": true
-      },
-      {
-       "start": "09:00",
-       "available": false
-      },
-      {
-       "start": "10:00",
-       "available": false
-      },
-      {
-       "start": "11:00",
-       "available": false
-      },
-      {
-       "start": "12:00",
-       "available": false
-      },
-      {
-       "start": "13:00",
-       "available": false
-      },
-      {
-       "start": "14:00",
-       "available": true
-      },
-      {
-       "start": "15:00",
-       "available": false
-      },
-      {
-       "start": "16:00",
-       "available": false
-      },
-      {
-       "start": "17:00",
-       "available": false
-      },
-      {
-       "start": "18:00",
-       "available": false
-      },
-      {
-       "start": "19:00",
-       "available": false
-      },
-      {
-       "start": "20:00",
-       "available": false
-      },
-      {
-       "start": "21:00",
-       "available": false
-      }
-     ]
-    },
-    {
-     "id": 79,
-     "name": "Badminton Court 5 (singles only)",
-     "location": "SPORTS - LG1",
-     "available": true,
-     "indoor": true,
-     "slots": [
-      {
-       "start": "08:00",
-       "available": false
-      },
-      {
-       "start": "09:00",
-       "available": true
-      },
-      {
-       "start": "10:00",
-       "available": false
-      },
-      {
-       "start": "11:00",
-       "available": false
-      },
-      {
-       "start": "12:00",
-       "available": false
-      },
-      {
-       "start": "13:00",
-       "available": true
-      },
-      {
-       "start": "14:00",
-       "available": false
-      },
-      {
-       "start": "15:00",
-       "available": false
-      },
-      {
-       "start": "16:00",
-       "available": false
-      },
-      {
-       "start": "17:00",
-       "available": false
-      },
-      {
-       "start": "18:00",
-       "available": false
-      },
-      {
-       "start": "19:00",
-       "available": false
-      },
-      {
-       "start": "20:00",
-       "available": false
-      },
-      {
-       "start": "21:00",
-       "available": true
-      }
-     ]
-    },
-    {
-     "id": 80,
-     "name": "Badminton Court 6 (singles only)",
-     "location": "SPORTS - LG1",
-     "available": true,
-     "indoor": true,
-     "slots": [
-      {
-       "start": "08:00",
-       "available": false
-      },
-      {
-       "start": "09:00",
-       "available": true
-      },
-      {
-       "start": "10:00",
-       "available": false
-      },
-      {
-       "start": "11:00",
-       "available": false
-      },
-      {
-       "start": "12:00",
-       "available": true
-      },
-      {
-       "start": "13:00",
-       "available": true
-      },
-      {
-       "start": "14:00",
-       "available": false
-      },
-      {
-       "start": "15:00",
-       "available": false
-      },
-      {
-       "start": "16:00",
-       "available": false
-      },
-      {
-       "start": "17:00",
-       "available": false
-      },
-      {
-       "start": "18:00",
-       "available": false
-      },
-      {
-       "start": "19:00",
-       "available": true
-      },
-      {
-       "start": "20:00",
-       "available": true
-      },
-      {
-       "start": "21:00",
-       "available": true
-      }
-     ]
-    },
-    {
-     "id": 100,
-     "name": "Badminton Court 1",
-     "location": "SPORTS - Seafront",
-     "available": true,
-     "indoor": true,
-     "slots": [
-      {
-       "start": "08:00",
-       "available": true
-      },
-      {
-       "start": "09:00",
-       "available": true
-      },
-      {
-       "start": "10:00",
-       "available": true
-      },
-      {
-       "start": "11:00",
-       "available": false
-      },
-      {
-       "start": "12:00",
-       "available": false
-      },
-      {
-       "start": "13:00",
-       "available": true
-      },
-      {
-       "start": "14:00",
-       "available": false
-      },
-      {
-       "start": "15:00",
-       "available": false
-      },
-      {
-       "start": "16:00",
-       "available": false
-      },
-      {
-       "start": "17:00",
-       "available": false
-      },
-      {
-       "start": "18:00",
-       "available": false
-      },
-      {
-       "start": "19:00",
-       "available": false
-      },
-      {
-       "start": "20:00",
-       "available": true
-      },
-      {
-       "start": "21:00",
-       "available": true
-      }
-     ]
-    },
-    {
-     "id": 101,
-     "name": "Badminton Court 2",
-     "location": "SPORTS - Seafront",
-     "available": true,
-     "indoor": true,
-     "slots": [
-      {
-       "start": "08:00",
-       "available": true
-      },
-      {
-       "start": "09:00",
-       "available": true
-      },
-      {
-       "start": "10:00",
-       "available": true
-      },
-      {
-       "start": "11:00",
-       "available": true
-      },
-      {
-       "start": "12:00",
-       "available": false
-      },
-      {
-       "start": "13:00",
-       "available": false
-      },
-      {
-       "start": "14:00",
-       "available": false
-      },
-      {
-       "start": "15:00",
-       "available": false
-      },
-      {
-       "start": "16:00",
-       "available": false
-      },
-      {
-       "start": "17:00",
-       "available": false
-      },
-      {
-       "start": "18:00",
-       "available": true
-      },
-      {
-       "start": "19:00",
-       "available": false
-      },
-      {
-       "start": "20:00",
-       "available": false
-      },
-      {
-       "start": "21:00",
-       "available": true
-      }
-     ]
-    }
-   ]
+   "courts": []
   },
   {
    "date": "2027-01-02",
@@ -517,7 +53,7 @@
       },
       {
        "start": "16:00",
-       "available": false
+       "available": true
       },
       {
        "start": "17:00",
@@ -655,7 +191,7 @@
       },
       {
        "start": "18:00",
-       "available": false
+       "available": true
       },
       {
        "start": "19:00",
@@ -720,7 +256,7 @@
       },
       {
        "start": "18:00",
-       "available": false
+       "available": true
       },
       {
        "start": "19:00",
@@ -732,7 +268,7 @@
       },
       {
        "start": "21:00",
-       "available": false
+       "available": true
       }
      ]
     },
@@ -1005,9 +541,66 @@
      "id": 2,
      "name": "Badminton Court 1",
      "location": "SPORTS - LG1",
-     "available": false,
+     "available": true,
      "indoor": true,
-     "slots": null
+     "slots": [
+      {
+       "start": "08:00",
+       "available": false
+      },
+      {
+       "start": "09:00",
+       "available": false
+      },
+      {
+       "start": "10:00",
+       "available": false
+      },
+      {
+       "start": "11:00",
+       "available": false
+      },
+      {
+       "start": "12:00",
+       "available": false
+      },
+      {
+       "start": "13:00",
+       "available": false
+      },
+      {
+       "start": "14:00",
+       "available": false
+      },
+      {
+       "start": "15:00",
+       "available": false
+      },
+      {
+       "start": "16:00",
+       "available": true
+      },
+      {
+       "start": "17:00",
+       "available": false
+      },
+      {
+       "start": "18:00",
+       "available": false
+      },
+      {
+       "start": "19:00",
+       "available": false
+      },
+      {
+       "start": "20:00",
+       "available": false
+      },
+      {
+       "start": "21:00",
+       "available": false
+      }
+     ]
     },
     {
      "id": 3,
@@ -3594,7 +3187,7 @@
       },
       {
        "start": "12:00",
-       "available": true
+       "available": false
       },
       {
        "start": "13:00",
@@ -3789,7 +3382,7 @@
       },
       {
        "start": "12:00",
-       "available": true
+       "available": false
       },
       {
        "start": "13:00",
@@ -3866,7 +3459,7 @@
       },
       {
        "start": "15:00",
-       "available": true
+       "available": false
       },
       {
        "start": "16:00",
@@ -3900,64 +3493,7 @@
      "location": "SPORTS - LG1",
      "available": true,
      "indoor": true,
-     "slots": [
-      {
-       "start": "08:00",
-       "available": true
-      },
-      {
-       "start": "09:00",
-       "available": true
-      },
-      {
-       "start": "10:00",
-       "available": true
-      },
-      {
-       "start": "11:00",
-       "available": true
-      },
-      {
-       "start": "12:00",
-       "available": true
-      },
-      {
-       "start": "13:00",
-       "available": false
-      },
-      {
-       "start": "14:00",
-       "available": true
-      },
-      {
-       "start": "15:00",
-       "available": true
-      },
-      {
-       "start": "16:00",
-       "available": false
-      },
-      {
-       "start": "17:00",
-       "available": false
-      },
-      {
-       "start": "18:00",
-       "available": false
-      },
-      {
-       "start": "19:00",
-       "available": false
-      },
-      {
-       "start": "20:00",
-       "available": false
-      },
-      {
-       "start": "21:00",
-       "available": false
-      }
-     ]
+     "slots": []
     },
     {
      "id": 100,
@@ -4004,7 +3540,7 @@
       },
       {
        "start": "17:00",
-       "available": true
+       "available": false
       },
       {
        "start": "18:00",
