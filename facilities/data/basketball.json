@@ -3,7 +3,7 @@
  "id": "2",
  "name": "篮球",
  "en": "Basketball",
- "fetched_at": "2027-01-02T22:15:38+08:00",
+ "fetched_at": "2027-01-02T23:15:03+08:00",
  "days": [
   {
    "date": "2027-01-02",
@@ -621,7 +621,64 @@
      "location": "SPORTS - LG1",
      "available": true,
      "indoor": true,
-     "slots": []
+     "slots": [
+      {
+       "start": "08:00",
+       "available": true
+      },
+      {
+       "start": "09:00",
+       "available": false
+      },
+      {
+       "start": "10:00",
+       "available": true
+      },
+      {
+       "start": "11:00",
+       "available": false
+      },
+      {
+       "start": "12:00",
+       "available": true
+      },
+      {
+       "start": "13:00",
+       "available": false
+      },
+      {
+       "start": "14:00",
+       "available": true
+      },
+      {
+       "start": "15:00",
+       "available": true
+      },
+      {
+       "start": "16:00",
+       "available": false
+      },
+      {
+       "start": "17:00",
+       "available": false
+      },
+      {
+       "start": "18:00",
+       "available": false
+      },
+      {
+       "start": "19:00",
+       "available": false
+      },
+      {
+       "start": "20:00",
+       "available": false
+      },
+      {
+       "start": "21:00",
+       "available": false
+      }
+     ]
     },
     {
      "id": 88,
