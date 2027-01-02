@@ -1,6 +1,6 @@
 {
  "date": "2027-01-02",
- "fetched_at": "2027-01-02T13:34:15+08:00",
+ "fetched_at": "2027-01-02T15:00:05+08:00",
  "areas": [
   {
    "date": "2027-01-02",
@@ -705,6 +705,18 @@
      "type": "R",
      "status": "booked",
      "entry_id": 2318769
+    },
+    {
+     "date": "2027-01-02",
+     "area": 3,
+     "area_name": "Group Study Rooms",
+     "room_id": 40,
+     "room": "LG4-05",
+     "start": "15:30",
+     "end": "17:30",
+     "type": "U",
+     "status": "booked",
+     "entry_id": 2318771
     },
     {
      "date": "2027-01-02",
