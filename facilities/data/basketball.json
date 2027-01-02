@@ -3,7 +3,7 @@
  "id": "2",
  "name": "篮球",
  "en": "Basketball",
- "fetched_at": "2027-01-02T08:21:18+08:00",
+ "fetched_at": "2027-01-02T09:15:04+08:00",
  "days": [
   {
    "date": "2027-01-02",
@@ -41,7 +41,7 @@
       },
       {
        "start": "14:00",
-       "available": false
+       "available": true
       },
       {
        "start": "15:00",
@@ -65,7 +65,7 @@
       },
       {
        "start": "20:00",
-       "available": true
+       "available": false
       },
       {
        "start": "21:00",
@@ -90,7 +90,7 @@
       },
       {
        "start": "10:00",
-       "available": true
+       "available": false
       },
       {
        "start": "11:00",
@@ -106,7 +106,7 @@
       },
       {
        "start": "14:00",
-       "available": false
+       "available": true
       },
       {
        "start": "15:00",
@@ -130,7 +130,7 @@
       },
       {
        "start": "20:00",
-       "available": true
+       "available": false
       },
       {
        "start": "21:00",
@@ -257,7 +257,7 @@
       },
       {
        "start": "13:00",
-       "available": false
+       "available": true
       },
       {
        "start": "14:00",
@@ -587,7 +587,7 @@
       },
       {
        "start": "10:00",
-       "available": true
+       "available": false
       },
       {
        "start": "11:00",
@@ -1992,7 +1992,7 @@
      "slots": [
       {
        "start": "08:00",
-       "available": true
+       "available": false
       },
       {
        "start": "09:00",
@@ -2012,7 +2012,7 @@
       },
       {
        "start": "13:00",
-       "available": true
+       "available": false
       },
       {
        "start": "14:00",
