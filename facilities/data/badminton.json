@@ -3,7 +3,7 @@
  "id": "3",
  "name": "羽毛球",
  "en": "Badminton",
- "fetched_at": "2027-01-02T19:15:01+08:00",
+ "fetched_at": "2027-01-02T20:15:05+08:00",
  "days": [
   {
    "date": "2027-01-02",
@@ -288,6 +288,27 @@
      "id": 100,
      "name": "Badminton Court 1",
      "location": "SPORTS - Seafront",
+     "available": false,
+     "indoor": true,
+     "slots": null
+    },
+    {
+     "id": 101,
+     "name": "Badminton Court 2",
+     "location": "SPORTS - Seafront",
+     "available": false,
+     "indoor": true,
+     "slots": null
+    }
+   ]
+  },
+  {
+   "date": "2027-01-03",
+   "courts": [
+    {
+     "id": 2,
+     "name": "Badminton Court 1",
+     "location": "SPORTS - LG1",
      "available": true,
      "indoor": true,
      "slots": [
@@ -337,38 +358,17 @@
       },
       {
        "start": "19:00",
-       "available": true
+       "available": false
       },
       {
        "start": "20:00",
-       "available": true
+       "available": false
       },
       {
        "start": "21:00",
-       "available": false
+       "available": true
       }
      ]
-    },
-    {
-     "id": 101,
-     "name": "Badminton Court 2",
-     "location": "SPORTS - Seafront",
-     "available": false,
-     "indoor": true,
-     "slots": null
-    }
-   ]
-  },
-  {
-   "date": "2027-01-03",
-   "courts": [
-    {
-     "id": 2,
-     "name": "Badminton Court 1",
-     "location": "SPORTS - LG1",
-     "available": false,
-     "indoor": true,
-     "slots": null
     },
     {
      "id": 3,
@@ -1127,7 +1127,7 @@
       },
       {
        "start": "15:00",
-       "available": true
+       "available": false
       },
       {
        "start": "16:00",
@@ -1518,7 +1518,7 @@
       },
       {
        "start": "14:00",
-       "available": true
+       "available": false
       },
       {
        "start": "15:00",

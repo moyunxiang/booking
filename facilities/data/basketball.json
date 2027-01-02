@@ -3,7 +3,7 @@
  "id": "2",
  "name": "篮球",
  "en": "Basketball",
- "fetched_at": "2027-01-02T19:15:01+08:00",
+ "fetched_at": "2027-01-02T20:15:05+08:00",
  "days": [
   {
    "date": "2027-01-02",
@@ -93,7 +93,7 @@
       },
       {
        "start": "20:00",
-       "available": true
+       "available": false
       },
       {
        "start": "21:00",
@@ -158,7 +158,7 @@
       },
       {
        "start": "20:00",
-       "available": true
+       "available": false
       },
       {
        "start": "21:00",
@@ -1296,7 +1296,7 @@
      "slots": [
       {
        "start": "08:00",
-       "available": true
+       "available": false
       },
       {
        "start": "09:00",
